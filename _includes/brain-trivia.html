@@ -1,0 +1,118 @@
+<section class="sampler" aria-labelledby="quiz-title">
+  <h2 id="quiz-title">Try a free neuroscience quiz</h2>
+  <p>Three questions, no timer. Choose one answer to see how it works.</p>
+  <div class="quiz-round">
+    <div class="quiz-step">
+      <h3 tabindex="-1"><small>Question 1 of 3</small>Which part of the brain helps you balance and coordinate movement?</h3>
+      <ul>
+        <li>Amygdala</li>
+        <li data-answer>Cerebellum</li>
+        <li>Hypothalamus</li>
+        <li>Corpus callosum</li>
+      </ul>
+      <details>
+        <summary>Show answer</summary>
+        <p><strong>Cerebellum.</strong> The cerebellum uses sensory feedback to fine-tune your movements and help you stay upright. <a href="https://nba.uth.tmc.edu/neuroscience/s3/chapter05.html">UTHealth Houston</a></p>
+      </details>
+    </div>
+    <div class="quiz-step">
+      <h3 tabindex="-1"><small>Question 2 of 3</small>What is a neurotransmitter?</h3>
+      <ul>
+        <li>A brain lobe</li>
+        <li>A protective membrane</li>
+        <li>A sensory receptor</li>
+        <li data-answer>A chemical messenger</li>
+      </ul>
+      <details>
+        <summary>Show answer</summary>
+        <p><strong>A chemical messenger.</strong> A neuron releases these chemicals into a tiny gap called a synaptic cleft. They bind to receptors on a nearby cell. <a href="https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain">NINDS</a></p>
+      </details>
+    </div>
+    <div class="quiz-step">
+      <h3 tabindex="-1"><small>Question 3 of 3</small>Which nerve carries visual signals from the retina to the brain?</h3>
+      <ul>
+        <li data-answer>Optic nerve</li>
+        <li>Auditory nerve</li>
+        <li>Vagus nerve</li>
+        <li>Facial nerve</li>
+      </ul>
+      <details>
+        <summary>Show answer</summary>
+        <p><strong>Optic nerve.</strong> Light-sensitive cells in the retina convert light into electrical signals. The optic nerve carries those signals to the brain. <a href="https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work">National Eye Institute</a></p>
+      </details>
+    </div>
+    <div class="quiz-step" hidden>
+      <h3 tabindex="-1">Quiz complete</h3>
+      <a class="button" href="{{ android_download }}" target="_blank" rel="noopener noreferrer"
+         data-store-app="{{ page.slug }}" data-store="google_play" data-store-placement="content_link"
+         data-google-play-app="{{ page.slug }}" data-google-play-placement="content-link">Play the full quiz on Android</a>
+      <p><button class="button button--secondary" type="button">Play again</button></p>
+    </div>
+  </div>
+</section>
+<script>
+(() => {
+  const round = document.querySelector('.quiz-round');
+  const steps = [...round.children];
+  const finish = steps.pop();
+  let score = 0;
+
+  function show(step) {
+    for (const panel of round.children) panel.classList.toggle('current', panel === step);
+    step.querySelector('h3').focus();
+  }
+
+  steps.forEach((step, index) => {
+    const answer = step.querySelector('[data-answer]');
+    const explanation = step.querySelector('details p');
+    const status = document.createElement('div');
+    status.setAttribute('role', 'status');
+    const next = document.createElement('button');
+    next.type = 'button';
+    next.className = 'button';
+    next.textContent = steps[index + 1] ? 'Next question' : 'See results';
+    next.onclick = () => {
+      finish.querySelector('h3').textContent = 'Quiz complete — ' + score + ' of ' + steps.length + ' correct';
+      show(steps[index + 1] || finish);
+    };
+    step.querySelector('details').replaceWith(status, next);
+    const choices = [...step.querySelectorAll('li')];
+    for (const item of choices) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = item.textContent;
+      item.replaceChildren(button);
+      button.onclick = () => {
+        if (step.classList.contains('answered')) return;
+        const correct = item === answer;
+        if (correct) score++;
+        step.classList.add('answered');
+        for (const choice of choices) {
+          const control = choice.firstElementChild;
+          control.setAttribute('aria-disabled', 'true');
+          if (control !== button) control.tabIndex = -1;
+        }
+        button.setAttribute('aria-pressed', 'true');
+        status.replaceChildren(correct ? 'Correct!' : 'Incorrect. The answer is', explanation);
+      };
+    }
+  });
+
+  finish.querySelector('button').onclick = () => {
+    score = 0;
+    for (const step of steps) {
+      step.classList.remove('answered');
+      step.querySelector('[role=status]').replaceChildren();
+      for (const button of step.querySelectorAll('li button')) {
+        button.removeAttribute('aria-disabled');
+        button.removeAttribute('aria-pressed');
+        button.tabIndex = 0;
+      }
+    }
+    show(steps[0]);
+  };
+  steps[0].classList.add('current');
+  finish.hidden = false;
+  round.classList.add('interactive');
+})();
+</script>
