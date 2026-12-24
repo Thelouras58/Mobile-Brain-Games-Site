@@ -41,6 +41,7 @@
         <figcaption>Gameplay screenshot.</figcaption>
       </figure>
       {% endif %}
+      {% if page.slug == "brain-trivia" %}{% include brain-trivia.html %}{% endif %}
       <div class="prose">{{ content }}</div>
       <section class="app-page__details" aria-labelledby="details-heading">
         <h2 id="details-heading">{% if page.slug == 'rate-your-mood' %}App details{% else %}Game details{% endif %}</h2>
