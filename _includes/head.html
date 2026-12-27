@@ -32,5 +32,6 @@
   <link rel="icon" type="image/png" href="{{ '/img/profile.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
 
+  {% if page.url == '/play/pattern-memory/' %}<link rel="stylesheet" href="{{ '/play/pattern-memory/game.css' | relative_url }}">{% endif %}
   {% include structured_data.html %}
 </head>
