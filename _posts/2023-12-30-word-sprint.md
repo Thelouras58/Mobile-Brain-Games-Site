@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Word Sprint: Fast Word Game for Android"
+title: "Word Sprint Game for Android – Timed Word Puzzles"
 app_name: "Word Sprint"
 home_order: 6
 permalink: /games/word-sprint/
@@ -36,7 +36,7 @@ cognitive_skills:
 card_description: "A quick word game for Android puzzle fans."
 summary: "A timed Android word game where players connect letters, find unique words, and score more for longer answers."
 download: https://play.google.com/store/apps/details?id=mobile.brain.games.wordsprint.word_sprint
-description: "Discover Word Sprint, an Android word game with quick word-finding rounds for players who enjoy short language puzzles."
+description: "Find as many different words as you can in a grid of letters before time runs out. Longer words earn more points. Get Word Sprint on Google Play."
 cta_copy: "Open Google Play to install Word Sprint."
 ---
 
