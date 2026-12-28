@@ -126,8 +126,7 @@ function setupPreviews() {
   const advance = byId('advance');
   let round;
   let seed = Date.now() >>> 0;
-  let lastClick = -Infinity;
-  let lastTile;
+  let previousTap;
   const icon = name => `<svg viewBox="0 0 48 48" aria-hidden="true"><use href="#${name}"/></svg>`;
   function shape(color, index) {
     const name = previews.shapes[index];
@@ -208,8 +207,6 @@ function setupPreviews() {
   function start(id) {
     // Consecutive seeds are spread out so the opening icon varies on replay.
     seed = (seed + 997) >>> 0;
-    lastTile = null;
-    lastClick = -Infinity;
     round = previews.create(id, seed);
     byId('game-name').textContent = byId(id).querySelector('h3').lastChild.textContent.trim();
     if (!dialog.open) dialog.showModal();
@@ -219,31 +216,36 @@ function setupPreviews() {
     button.hidden = false;
     button.onclick = () => start(button.dataset.game);
   });
-  function rapid() {
-    const now = performance.now();
-    if (now - lastClick < 280) return true;
-    lastClick = now;
-    return false;
+  // A transition can put another control directly under the second tap.
+  // Keep separate tiles responsive and leave keyboard activation alone.
+  dialog.addEventListener('click', event => {
+    if (!event.detail) return;
+    const {clientX: x, clientY: y, timeStamp: time} = event;
+    if (previousTap && time - previousTap.time < 300 &&
+        Math.hypot(x - previousTap.x, y - previousTap.y) < 28) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      return;
+    }
+    previousTap = {x, y, time};
+  }, true);
+
+  // A same-page Back from #previews must not leave a modal over the hero.
+  function closePreview() {
+    if (dialog.open) dialog.close();
   }
+  window.addEventListener('popstate', closePreview);
+  window.addEventListener('pagehide', closePreview);
   dialog.addEventListener('keydown', e => {
     if (e.repeat && ['Enter', ' '].includes(e.key)) e.preventDefault();
   });
   stage.onclick = event => {
     const button = event.target.closest('button');
     if (!button || button.disabled || button.hasAttribute('aria-disabled')) return;
-    if (round.state.game !== 'focus-finder' && rapid()) return;
-    if (round.state.game === 'focus-finder') {
-      if (button === lastTile && performance.now() - lastClick < 280) return;
-      lastClick = performance.now();
-      lastTile = button;
-    }
     const index = [...stage.querySelectorAll('button')].indexOf(button);
     if (!round.choose(index)) return;
     const s = round.state;
-    if (s.phase !== 'choose') {
-      lastClick = performance.now();
-      return render();
-    }
+    if (s.phase !== 'choose') return render();
     // Keep the search board and focus position stable between hits.
     byId('meter').value = s.correct;
     byId('feedback').textContent = s.message;
@@ -254,7 +256,7 @@ function setupPreviews() {
     }
   };
   advance.onclick = () => {
-    if (rapid()) return;
+    if (advance.hidden) return;
     if (round.state.phase === 'done') start(round.state.game);
     else if (round.advance()) render();
   };
@@ -267,8 +269,7 @@ function setupPreviews() {
   dialog.onclose = () => {
     if (dialog.open) return;
     round = null;
-    lastTile = null;
-    lastClick = -Infinity;
+    previousTap = null;
     stage.replaceChildren();
   };
 }
