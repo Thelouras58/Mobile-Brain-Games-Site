@@ -89,15 +89,49 @@ def run(url, width):
         press(loc('a[href="#previews"]'))
         page.wait_for_timeout(600)
         assert page.url.endswith('#previews')
+        if width == 320:
+            first = loc('[data-game]').first.bounding_box()
+            assert first['y'] + first['height'] <= 568
+        press(loc('[data-game]').first)
+        page.go_back()
+        loc('#preview').wait_for(state='hidden')
+        page.go_forward()
+        page.wait_for_url(url + ROUTE + '#previews')
+
+        def rotate():
+            if width not in (320, 375):
+                return
+            portrait = page.viewport_size
+            page.set_viewport_size({'width': portrait['height'], 'height': width})
+            fit()
+            grid = loc('.choices').bounding_box()
+            assert 0 <= grid['y'] and grid['y'] + grid['height'] <= width
+            for control in [feedback, advance, loc('#restart')]:
+                box = control.bounding_box()
+                if box:
+                    assert box['x'] + box['width'] <= grid['x']
+                    assert box['y'] + box['height'] <= width
+            capture('landscape-' + game)
+            page.set_viewport_size(portrait)
+
         for game in GAMES:
             launcher = loc(f'[data-game="{game}"]')
             press(launcher)
             capture(game + '-intro')
-            press(advance)
+            if width in (320, 375):
+                box = advance.bounding_box()
+                for _ in range(2):
+                    page.touchscreen.tap(box['x'] + box['width']/2, box['y'] + box['height']/2)
+                assert not feedback.text_content().strip(), repr(feedback.text_content())
+                assert loc('#preview').get_attribute('data-phase') == (
+                    'reveal' if game == 'memory-flow' else 'choose')
+                page.wait_for_timeout(310)
+            else:
+                step(advance)
             assert loc('#preview').get_attribute('data-phase') != 'intro'
-            press(loc('#restart'))
+            step(loc('#restart'))
             assert loc('#preview').get_attribute('data-phase') == 'intro'
-            press(advance)
+            step(advance)
             if game == 'focus-finder':
                 for board in range(3):
                     capture('focus-' + str(board))
@@ -106,6 +140,7 @@ def run(url, width):
                     hits = [i for i, name in enumerate(names) if name == target]
                     assert len(hits) == board + 3
                     if board == 0:
+                        rotate()
                         initial = names
                         press(options.nth(next(i for i,n in enumerate(names) if n != target)))
                         assert 'Look for' in feedback.inner_text()
@@ -133,6 +168,7 @@ def run(url, width):
                     if n < 8:
                         assert options.nth(i).is_disabled()
                         if n == 0:
+                            rotate()
                             capture('rule-feedback')
                         assert ('Match by' if n == 0 else 'Correct!') in feedback.inner_text()
                         step(advance)
@@ -155,6 +191,7 @@ def run(url, width):
                     idx = labels.index(previous)
                     step(options.nth(1-idx if n == 0 else idx))
                     if n == 0:
+                        rotate()
                         assert previous in feedback.inner_text()
                         step(advance)
                         assert loc('.piece').inner_text().strip() == previous
@@ -164,13 +201,14 @@ def run(url, width):
             assert 'complete' in loc('#stage').inner_text()
             assert {'focus-finder':'13 choices','rule-switcher':'9 choices',
                     'memory-flow':'7 choices'}[game] in loc('#stage').inner_text()
+            page.wait_for_timeout(310)
             store('content_link')
             if width == 390:
                 press(loc('#another'))
                 assert not loc('#preview').is_visible()
             else:
                 step(advance)
-                press(advance)
+                step(advance)
                 if game == 'focus-finder':
                     assert options.evaluate_all('els=>els.map(e=>e.getAttribute("aria-label"))') != initial
                 if game == 'rule-switcher':
@@ -184,7 +222,7 @@ def run(url, width):
         page.add_style_tag(content='html{font-size:200%}')
         for game in GAMES:
             press(loc(f'[data-game="{game}"]'))
-            press(advance)
+            step(advance)
             if game == 'memory-flow':
                 step(advance)
             capture('large-' + game)
@@ -192,7 +230,7 @@ def run(url, width):
                 assert options.first.bounding_box()['width'] > 175
             step(options.first)
             fit()
-            press(loc('#close'))
+            step(loc('#close'))
         fit()
         assert all(u.startswith('https://www.googletagmanager.com/') for u in external), external
         assert not errors, errors
