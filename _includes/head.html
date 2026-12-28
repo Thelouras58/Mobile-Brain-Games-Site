@@ -33,5 +33,5 @@
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
 
   {% if page.url == '/play/pattern-memory/' %}<link rel="stylesheet" href="{{ '/play/pattern-memory/game.css' | relative_url }}">{% endif %}
-  {% include structured_data.html %}
+  {% if page.layout == 'premium' %}<link rel="stylesheet" href="{{ '/premium.css' | relative_url }}">{% endif %}{% include structured_data.html %}
 </head>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+{% include head.html %}
+<body class="premium" data-page-app="{{ page.slug }}">
+  {% include nav.html %}
+  {% include premium-symbols.html %}
+  <main>
+    <header class="intro">
+      <div class="content-width split">
+        <div>
+          <h1><span class="eyebrow">{{ page.app_name }}</span> {{ page.h1 }}</h1>
+          <p>Play three short games here. Get a fresh mix of three challenges each day in the Android app.</p>
+          <div class="button-group">
+            <a class="button" href="#previews">Try free mini games ↓</a>
+            {% include premium-store.html placement="app_hero" %}
+          </div>
+          <p class="note">Free to install on Android. Optional Pro upgrades.</p>
+        </div>
+        <svg class="art" viewBox="0 0 420 276" aria-hidden="true">
+          <path d="M51 133C14 94 99 25 171 34S323 9 372 79s-4 154-85 155-157 66-236-101" fill="#bce9dc"/>
+          <path d="M47 189Q117 1 213 146T389 66" stroke="#147e68" stroke-dasharray="6 8" stroke-width="3" fill="none"/>
+          <g transform="rotate(-17 110 130)">
+            <rect x="42" y="61" width="136" height="136" rx="30" fill="#172b3a"/>
+            <use href="#star" x="61" y="80" width="98" height="98" fill="#ffd16b"/>
+          </g>
+          <g transform="rotate(15 311 117)">
+            <rect x="244" y="49" width="136" height="136" rx="30" fill="#68479b"/>
+            <use href="#moon" x="263" y="68" width="98" height="98" fill="#f5edff"/>
+          </g>
+          <g transform="rotate(5 205 177)">
+            <rect x="137" y="109" width="136" height="136" rx="30" fill="white"/>
+            <use href="#triangle" x="148" y="121" width="89" height="89" fill="#e46444"/>
+            <circle cx="228" cy="195" r="32" fill="#167567"/>
+          </g>
+        </svg>
+      </div>
+    </header>
+    <section class="content-width block" id="previews" aria-labelledby="choose">
+      <h2 id="choose" tabindex="-1">Choose a free web preview</h2>
+      <p>Play at your own pace. No sign-in, ads or timer. These short versions use simpler rounds and scores than the app.</p>
+      <div class="games">
+        {% for game in page.previews %}
+        <article id="{{ game.id }}">
+          <div class="diagram" aria-hidden="true">
+            {% for icon in game.icons %}
+            <svg viewBox="0 0 48 48"><use href="#{{ icon }}"/></svg>
+            {% endfor %}
+          </div>
+          <h3><span class="eyebrow">{{ game.type }}</span> {{ game.name }}</h3>
+          <strong>In the app: {{ game.access }}</strong>
+          <p>{{ game.rules }}</p>
+          <button type="button" class="button" data-game="{{ game.id }}" aria-haspopup="dialog" hidden>Play {{ game.name }}</button>
+        </article>
+        {% endfor %}
+      </div>
+      <noscript><p>Turn on JavaScript to play. You can still read the examples and explore the Android collection below.</p></noscript>
+    </section>
+    <dialog id="preview" aria-labelledby="game-name">
+      <div class="tools">
+        <h2 id="game-name"></h2>
+        <button type="button" id="close">Close ×</button>
+      </div>
+      <progress id="meter" aria-label="Preview progress" hidden></progress>
+      <div id="stage" role="group"></div>
+      <p role="status" aria-atomic="true" id="feedback"></p>
+      <button type="button" id="advance" class="button"></button>
+      <div id="finished" hidden>
+        <button type="button" id="another">Try another game</button>
+        {% include premium-store.html placement="content_link" %}
+        <p class="note">Free Android install with optional Pro upgrades.</p>
+      </div>
+      <button type="button" id="restart">Restart preview</button>
+    </dialog>
+    <section class="collection">
+      <div class="content-width split block">
+        <div class="copy">{{ content }}</div>
+        <div class="screens">
+          <figure>
+            <img src="{{ page.screenshot | relative_url }}" alt="{{ page.screenshot_alt }}" loading="lazy" width="{{ page.screenshot_width }}" height="{{ page.screenshot_height }}">
+            <figcaption>Game catalog</figcaption>
+          </figure>
+          <figure>
+            <img src="{{ '/img/screenshots/premium-progress.jpg' | relative_url }}" alt="Android progress view showing a five-category chart, play count, streak and recent activity" loading="lazy" width="540" height="1200">
+            <figcaption>Progress overview</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="content-width block faq">
+      <h2>Questions about playing</h2>
+      <details><summary>Are the browser games free?</summary>Yes. Replay all three as often as you like, including the Memory Flow preview.</details>
+      <details><summary>Do I need to download anything?</summary>No download is needed here. Install the Android app for daily workouts and progress tracking.</details>
+      <details><summary>What does Premium unlock?</summary>Mobile Brain Games Premium is the free-to-install app. Its optional Pro upgrade unlocks more games, unlimited daily play and deeper progress views. Check the app for current prices.</details>
+      <h2>Ready for a daily workout?</h2>
+      <div class="button-group">
+        {% include premium-store.html placement="app_bottom" %}
+        <a href="{{ page.privacy_policy_url | relative_url }}">Privacy policy</a>
+      </div>
+      <p class="note">Google Play lists the app as “Mobile Brain Training Games!” It contains ads and offers in-app purchases.</p>
+      <h3>Explore more</h3>
+      <div class="button-group">
+        {% for slug in page.related_game_slugs %}
+        {% assign related = site.posts | where: 'slug', slug | first %}
+        <a href="{{ related.url | relative_url }}">{{ related.app_name }}</a>
+        {% endfor %}
+        <a href="{{ '/parents/' | relative_url }}">Family guide</a>
+        <a href="{{ '/games/' | relative_url }}">All games</a>
+      </div>
+    </section>
+  </main>
+  {% include footer.html %}
+  {% include js.html %}
+  <script defer src="{{ '/js/premium.js' | relative_url }}"></script>
+</body>
+</html>
