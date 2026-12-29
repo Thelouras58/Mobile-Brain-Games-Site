@@ -1,6 +1,9 @@
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">{% if page.privacy_no_tracking %}
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">{% endif %}
   <title>{{ page.title | default: site.title | escape }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
@@ -30,7 +33,8 @@
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS" href="{{ '/feed.xml' | relative_url }}">
   <link rel="icon" type="image/png" href="{{ '/img/profile.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">{% if page.privacy_no_tracking %}
+  <link rel="stylesheet" href="{{ '/privacy/quick-maths-policy.css' | relative_url }}">{% endif %}
 
   {% if page.url == '/play/pattern-memory/' %}<link rel="stylesheet" href="{{ '/play/pattern-memory/game.css' | relative_url }}">{% endif %}
   {% if page.layout == 'premium' %}<link rel="stylesheet" href="{{ '/premium.css' | relative_url }}">{% endif %}{% include structured_data.html %}

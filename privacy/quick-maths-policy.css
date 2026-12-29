@@ -1,0 +1,7 @@
+/* Loaded only on the child-focused privacy route. Keep long technical names
+   readable with mobile widths and large browser text settings. */
+body { font-size: 1rem; overflow-wrap: anywhere; }
+.site-nav { position: static; }
+.site-nav__brand, .site-nav__links, .content-width { min-width: 0; }
+.site-nav__inner, .site-nav__links { flex-wrap: wrap; }
+.prose code { white-space: normal; }
