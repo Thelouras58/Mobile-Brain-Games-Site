@@ -3,9 +3,12 @@ layout: page
 title: "Quick Tap Privacy Policy"
 description: "How Quick Tap handles local game data, advertising, optional usage analytics, and your privacy choices."
 permalink: /privacy/quick-tap/
+privacy_no_tracking: true
 ---
 
 Mobile Brain Games, operated by Konstantinos Panagiotis Thelouras in Greece, provides the app **Brain Game: Focus & Reaction**, known as Quick Tap on this site. This policy explains how the Android app handles information across its versions. You can contact us at [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com).
+
+**Last updated: [actual publication date]**
 
 ## Age and game data
 
@@ -46,6 +49,10 @@ For more details, see [Google Analytics data privacy and security](https://suppo
 Where applicable, you have rights to access, correct or erase personal data, restrict processing, request portability, object to processing and withdraw consent. You can also lodge a complaint with your local data protection authority. Withdrawal does not affect the lawfulness of processing before withdrawal. You do not need to create an account to exercise these rights.
 
 Contact [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com) with a question or privacy request. We will explain which information can be identified and what steps can be taken to address your request. Uninstalling the game does not automatically erase previously transmitted data or device backups.
+
+## This privacy-policy page
+
+This specific website page does not load advertising or analytics tags. It is hosted on GitHub Pages, which records and stores visitor IP addresses for security purposes. Ordinary hosting requests are separate from the app's optional usage analytics. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Other website pages and services may have different privacy practices.
 
 ## Changes to this policy
 

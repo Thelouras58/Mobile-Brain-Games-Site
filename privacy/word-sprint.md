@@ -1,24 +1,37 @@
 ---
 layout: page
 title: "Word Sprint Privacy Policy"
-description: "Privacy policy for the Word Sprint Android app."
+description: "Privacy information for Word Sprint, including local game data and optional adult usage analytics."
 permalink: /privacy/word-sprint/
+privacy_no_tracking: true
 ---
 
-Mobile Brain Games built the Word Sprint: Brain Game app.
+Mobile Brain Games makes Word Sprint, a word puzzle game designed for players ages 9 and up. Contact us at [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com) for privacy questions. Game scores, game history, settings and your privacy choice are stored locally on your device. Gameplay does not require an account or an internet connection. The currently distributed older Android version 1.1.0 does not collect usage analytics.
 
-## Data collection and sharing
+**Last updated: [actual publication date]**
 
-The app does not use analytics, collect user data, or share user data.
+## Age check and optional Android usage analytics (versions with the Privacy settings control)
 
-## Technical stack
+In the upcoming version with this control, the game asks for a year of birth on the device to determine adult eligibility. We do not save or send that year; only an age-eligibility and privacy choice is saved on the device. Players who skip the question or are underage can play the same games and are not offered usage analytics. We take a conservative adult-only approach: the calendar year someone turns 18 is treated as uncertain when we have only their birth year. We do not request exact birth dates, accounts, or parent contact information for analytics. Usage analytics is off by default and is enabled only if an adult-eligible player opts in.
 
-The app is built with Flutter and Dart and uses `cupertino_icons` and `shared_preferences`.
+If an adult-eligible player chooses **Allow usage analytics**, Word Sprint uses Google Analytics for Firebase to understand app usage and improve the game. This optional processing is based on the player's consent. It records screens visited, tutorial progress, game starts, replays, completions and unfinished runs. Game results sent to Analytics are aggregate values: score, words found, number of incorrect submissions, submission success rate and time remaining on exit.
 
-## Children’s privacy
+We do not send the words you enter, individual letter taps, your locally stored game history, name, email or a custom user ID. Firebase's SDK also collects a random app-instance identifier, standard app/device/usage information such as app version, device model, operating system and sessions, and approximate region inferred from IP address. This is not a request for precise device location. Aggregate game payloads do not mean the underlying SDK data is anonymous.
 
-This service does not address anyone under the age of 13.
+Advertising identifier collection and advertising-related consent are disabled. Word Sprint does not use AdMob ads, personalized advertising, Firebase Authentication, a cloud score database, or Crashlytics. No age or birth year is sent to Analytics. The neutral age screen and privacy choice do not affect gameplay.
 
-## Changes to this policy
+You may select **Not now**, skip the age check, or turn off analytics later in **Privacy settings** from the main menu. Withdrawal stops future collection and clears locally queued Analytics data/installation ID, but does not automatically delete data already transmitted. Changing the age choice also revokes analytics and requires a new adult opt-in. Reinstalling or clearing local app data may require choosing again. If more than one person uses your device, reset the age choice when the player changes. Your game history is not removed by changing privacy settings.
 
-This policy may be updated from time to time. Changes will be posted on this page.
+## Data processing, retention and rights
+
+Google processes the analytics data through its Firebase/Google Analytics services. See [Google's privacy policy](https://policies.google.com/privacy) and [Firebase privacy information](https://firebase.google.com/support/privacy). We use Analytics for usage measurement and improvement, not behavioral ads. Google services may process data outside your country in accordance with their applicable contractual safeguards and privacy terms.
+
+**[Before publication, replace this editorial requirement with verified GA4 event/user retention details, including whether reset-on-new-activity applies and any relevant aggregate retention.]**
+
+If you have questions, wish to access, correct or request deletion of data, or want to exercise your privacy rights, contact [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com). We may need information to identify your records, as the game has no account system. You may also complain to your local data protection authority. Withdrawal does not affect processing carried out before withdrawal.
+
+**[Before publication, verify the available Analytics user-deletion workflow without promising deletion beyond what can be verified.]** [GA4 User Deletion API](https://developers.google.com/analytics/devguides/config/userdeletion/v3)
+
+## This privacy-policy page
+
+This specific website page does not load advertising or analytics tags. It is hosted on GitHub Pages, which records and stores visitor IP addresses for security purposes. Ordinary hosting requests are separate from the game's optional usage analytics. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Other website pages and services may have different privacy practices.

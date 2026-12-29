@@ -1,4 +1,4 @@
-/* Loaded only on the child-focused privacy route. Keep long technical names
+/* Loaded only on selected privacy-policy routes. Keep long technical names
    readable with mobile widths and large browser text settings. */
 body { font-size: 1rem; overflow-wrap: anywhere; }
 .site-nav { position: static; }

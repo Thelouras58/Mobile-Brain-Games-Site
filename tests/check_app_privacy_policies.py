@@ -1,4 +1,4 @@
-"""Assert the rendered child-focused privacy route cannot load tracking.
+"""Assert selected rendered app privacy routes cannot load tracking.
 
 Run against Jekyll's output after build; other marketing pages must retain
 existing analytics integration and remain canonical. No external requests.
@@ -24,21 +24,25 @@ def same_origin_resource(url: str) -> bool:
     return not parsed.scheme and not parsed.netloc and not url.startswith("//")
 
 
-def main() -> None:
-    root = Path("_site")
-    relative = "privacy/quick-maths/index.html"
+def check_policy(root: Path, slug: str) -> None:
+    relative = f"privacy/{slug}/index.html"
     html = (root / relative).read_text(encoding="utf-8")
     policy = Policy()
     policy.feed(html)
     tags = policy.tags
     assert sum(tag == "h1" for tag, _ in tags) == 1
-    assert {a.get("lang") for tag, a in tags if tag == "section"} >= {"en", "el"}
-    assert {a.get("id") for tag, a in tags if tag == "h2"} >= {"english", "ellinika"}
+    if slug == "quick-maths":
+        assert {a.get("lang") for tag, a in tags if tag == "section"} >= {"en", "el"}
+        assert {a.get("id") for tag, a in tags if tag == "h2"} >= {"english", "ellinika"}
+        assert "mobile.brain.games.quickmaths" in html
+    elif slug == "word-sprint":
+        assert "ages 9 and up" in html and "off by default" in html and "1.1.0" in html
+    elif slug == "quick-tap":
+        assert "aged 13 and older" in html and "off by default" in html and "Earlier app versions" in html
     assert {a.get("href") for tag, a in tags if tag == "link" and a.get("rel") == "canonical"} == {
-        "https://mobilebraingames.com/privacy/quick-maths/"
+        f"https://mobilebraingames.com/privacy/{slug}/"
     }
     assert "GitHub Pages" in html and "hello@mobilebraingames.com" in html
-    assert "mobile.brain.games.quickmaths" in html
     csp = next(a["content"] for tag, a in tags if tag == "meta" and a.get("http-equiv") == "Content-Security-Policy")
     assert all(x in csp.split("; ") for x in ("default-src 'self'", "script-src 'none'", "connect-src 'none'", "frame-src 'none'"))
     assert any(tag == "meta" and a.get("name") == "referrer" and a.get("content") == "no-referrer" for tag, a in tags)
@@ -54,22 +58,27 @@ def main() -> None:
             if attribute in a:
                 assert same_origin_resource(a[attribute]), (tag, a)
     assert not re.search(r"googletagmanager|google-analytics|doubleclick|gtag\s*\(|android-smart-banner\.js|motion\.js", html, re.I)
-    for stylesheet in ("style.css", "privacy/quick-maths-policy.css"):
+    for stylesheet in ("style.css", "privacy/app-policy.css"):
         css = (root / stylesheet).read_text(encoding="utf-8")
         assert not re.search(r"@import\s|url\(\s*['\"]?(?:https?:|//)", css, re.I), stylesheet
+
+def main() -> None:
+    root = Path("_site")
+    for slug in ("quick-maths", "word-sprint", "quick-tap"):
+        check_policy(root, slug)
 
     # These are the current home/SEO experiment routes, which intentionally
     # retain their existing analytics invocation and shared scripts.
     marketing = ["index.html", "games/index.html", "games/quick-maths/index.html",
                  "games/word-sprint/index.html", "games/mobile-brain-games-premium/index.html",
                  "games/brain-trivia/index.html", "play/pattern-memory/index.html",
-                 "privacy/quick-tap/index.html"]
+                 "privacy/simple-memory-game/index.html"]
     for path in marketing:
         text = (root / path).read_text(encoding="utf-8")
         assert "googletagmanager.com/gtag/js" in text and "gtag('config'" in text, path
         assert "android-smart-banner.js" in text, path
         assert "script-src 'none'" not in text, path
-    print("Mimi privacy rendered-route checks passed; existing marketing/SEO tags preserved.")
+    print("Selected app privacy rendered-route checks passed; existing marketing/SEO tags preserved.")
 
 
 if __name__ == "__main__":
