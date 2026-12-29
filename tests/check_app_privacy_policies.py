@@ -37,6 +37,7 @@ def check_policy(root: Path, slug: str) -> None:
         assert "mobile.brain.games.quickmaths" in html
     elif slug == "word-sprint":
         assert "ages 9 and up" in html and "off by default" in html and "1.1.0" in html
+        assert "not transferred in Android backups" in html and "restoring a backup to a new installation" in html
     elif slug == "quick-tap":
         assert "aged 13 and older" in html and "off by default" in html and "Earlier app versions" in html
     assert {a.get("href") for tag, a in tags if tag == "link" and a.get("rel") == "canonical"} == {
