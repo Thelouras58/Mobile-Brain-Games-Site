@@ -1,8 +1,8 @@
 ---
-layout: app
-title: "Mobile Brain Games Premium | Android Game Collection"
+layout: premium
+title: "Daily Brain Games for Android – Try 3 Free Games | Mobile Brain Games"
 app_name: "Mobile Brain Games Premium"
-h1: "Mobile Brain Games Premium: Daily Puzzle Collection for Android"
+h1: "Daily brain games for Android"
 home_order: 0
 portfolio_visible: false
 permalink: /games/mobile-brain-games-premium/
@@ -10,23 +10,23 @@ slug: mobile-brain-games-premium
 privacy_policy_url: /privacy/mobile-brain-games-premium/
 directory_group: collection
 offer_price: 0
-last_modified_at: 2026-11-06
-store_name: "Mobile Brain Games: Premium"
+last_modified_at: 2026-12-28
+store_name: "Mobile Brain Training Games!"
 store_ads: "Yes"
 store_purchases: Optional in-app purchases
 platforms:
   - id: android
-    name: "Mobile Brain Games: Premium"
+    name: "Mobile Brain Training Games!"
     url: https://play.google.com/store/apps/details?id=mobile.brain.games.mobile_brain_games_premium
     ads: "Contains ads"
     purchases: "Offers in-app purchases"
-    verified_on: 2026-11-06
+    verified_on: 2026-12-28
     source: https://play.google.com/store/apps/details?id=mobile.brain.games.mobile_brain_games_premium
     verification_method: public_listing
 screenshot: /img/screenshots/brain-games.jpg
 screenshot_width: 266
 screenshot_height: 592
-screenshot_alt: Mobile Brain Games Premium catalogue with memory and attention games
+screenshot_alt: Android game catalog showing Pattern Recall, Focus Finder and Rule Switcher
 related_game_slugs:
   - simple-memory-game
   - quick-maths
@@ -47,26 +47,36 @@ cognitive_skills:
 summary: "An Android collection of short memory, focus, speed, rule-switching, and word games. Free to install, with optional Premium upgrades."
 card_description: "A free-to-install collection of short games with optional Premium upgrades."
 download: https://play.google.com/store/apps/details?id=mobile.brain.games.mobile_brain_games_premium
-description: "Explore short daily puzzles in Mobile Brain Games Premium for Android. Free to install, with optional in-app Premium games and features."
-keywords: "Mobile Brain Games Premium, Android brain training game, brain games premium, memory games Android, focus games Android, daily brain workout, processing speed game, executive function game, language games Android, Google Play brain games"
-cta_copy: "Open Google Play to install the free app. Optional Premium upgrades are available in the app; check current pricing before buying."
-cta_label: "Start Playing on Google Play"
+description: "Try three free mini games online. Find target symbols, switch sorting rules and remember icons. Get daily brain games on Android with optional Pro upgrades."
+previews:
+  - id: focus-finder
+    name: Focus Finder
+    type: Visual search game
+    access: Free
+    icons: [triangle, star, circle, star]
+    rules: "Find every copy of the target on three boards. If the target is a star, pick only the stars."
+  - id: rule-switcher
+    name: Rule Switcher
+    type: Rule switching game
+    access: Free
+    icons: [square, circle, triangle]
+    rules: "Sort eight cards by color or shape. A red circle goes with red under Color and with circles under Shape."
+  - id: memory-flow
+    name: Memory Flow
+    type: Icon memory game
+    access: Pro
+    icons: [moon, heart, bolt]
+    rules: "Remember one icon across six pairs. Saw a moon? Pick it from a moon and a heart, then remember the heart."
 ---
 
-## What does the free app include?
+## Inside the Android app
 
-The Android app offers a daily sequence of three short games from its wider catalogue. Free modes include Pattern Recall, Quick Tap, Focus Finder, Rule Switcher, and Word Sprint. The activities involve remembering a pattern, responding to a visual prompt, finding a target, switching rules, or working with words.
+Your Daily Workout brings together three short games from different categories. Browse the catalog to choose your own mix.
 
-The games are for play and do not establish a medical, diagnostic, or therapeutic benefit.
+### Free with daily limits
 
-## What does Premium unlock?
+Try Pattern Recall for memory, Focus Finder for attention, Quick Tap for speed, Rule Switcher for executive function and Word Sprint for language.
 
-Optional in-app purchases unlock additional games—including Memory Flow, Rapid Radar, Focus Frenzy, Priority Pop, and Compound Crash—plus unlimited daily play and deeper progress views.
+### Optional Pro upgrade
 
-## How do the progress views work?
-
-The app shows streaks, game-category breakdowns, and a Cognitive Balance Radar Chart. These describe your in-game activity; they are not an assessment of cognitive health or ability.
-
-## Who is the collection for?
-
-The Google Play description highlights high-contrast themes, bold text, and large touch targets. Players can start with the free games and decide whether the pace and wording suit them. See the [family guide]({{ '/parents/' | relative_url }}) for a comparison with simpler matching and maths games.
+Play Memory Flow, Focus Frenzy, Rapid Radar, Priority Pop and Compound Crash. Explore streaks and category breakdowns to see what you’ve played. These stats describe your game activity, not your health.

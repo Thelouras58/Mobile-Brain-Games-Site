@@ -139,3 +139,19 @@ body.has-android-smart-banner{padding-bottom:calc(76px + env(safe-area-inset-bot
 @keyframes mbg-image-fade{from{opacity:.85}to{opacity:1}}
 @keyframes mbg-count-pop{0%{transform:scale(.92)}55%{transform:scale(1.08);background:rgba(255,255,255,.2)}100%{transform:scale(1);background:rgba(255,255,255,.12)}}
 @media (max-width:620px){.site-nav__inner{flex-wrap:wrap;justify-content:center;gap:0;min-height:4.5rem;padding:.5rem 0}.site-nav__brand{width:100%;text-align:center}.site-nav__links{justify-content:center;flex-wrap:wrap;gap:.7rem;font-size:.9rem}.site-nav__links a{min-height:34px}.hero__content{padding:4rem 0}.hero__heading span{white-space:normal}.section{padding:3.5rem 0}.featured-game{align-items:flex-start;flex-direction:column}.game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:1.5rem}.game-card__content{padding:.75rem}.game-card__content h3{font-size:1rem}.game-card__content p{display:none}.game-card__content span{font-size:.85rem}.app-page__intro{grid-template-columns:1fr}.app-page__icon{max-width:220px}.app-page__details dl,.fact-grid{grid-template-columns:1fr}}
+
+.sampler{padding:1rem;background:var(--surface);border:1px solid var(--line);border-radius:.75rem;overflow-wrap:anywhere}
+.sampler h2{font-size:1.6rem}
+.sampler small{display:block;color:var(--accent-dark);margin-bottom:.5rem}
+.sampler button{font:inherit;border:0;cursor:pointer}
+.quiz-round.interactive{display:grid}
+.quiz-round.interactive .quiz-step{grid-area:1/1;min-width:0;visibility:hidden}
+.quiz-round.interactive .current{visibility:visible}
+.quiz-round.interactive ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.6rem;list-style:none;padding:0}
+.quiz-round.interactive li button{width:100%;height:100%;min-height:48px;text-align:left;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:.4rem;padding:.6rem}
+.quiz-round.interactive li button:hover,.quiz-round.interactive li button[aria-pressed]{border-color:var(--accent)}
+.quiz-round.interactive li button[aria-disabled]{cursor:default}
+.quiz-round.interactive li button[aria-pressed]{background:var(--ink);color:white;outline-color:var(--ink)}
+.quiz-step [role=status]{min-height:9em}
+.quiz-step:not(.answered) > button{visibility:hidden}
+@media(max-width:480px){.quiz-step [role=status]{min-height:13em}}

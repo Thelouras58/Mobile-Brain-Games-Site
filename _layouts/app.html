@@ -25,6 +25,7 @@
           <p class="lead">{{ page.summary }}</p>
           <div class="button-group">
             <a class="button" href="{{ android_download }}" target="_blank" rel="noopener noreferrer" data-store-app="{{ page.slug }}" data-store="google_play" data-store-placement="app_hero" data-google-play-app="{{ page.slug }}" data-google-play-placement="app-hero">{% if web_play_url %}Download for Android{% elsif page.cta_label %}{{ page.cta_label }}{% else %}Get {{ page.app_name }} on Google Play{% endif %}</a>
+            {% if page.slug == 'pattern-lock-brain-games' %}<a class="button button--secondary" href="{{ '/play/pattern-memory/' | relative_url }}">Practice pattern memory in your browser</a>{% endif %}
             {% if ios_download %}<a class="button" href="{{ ios_download }}" target="_blank" rel="noopener noreferrer" data-store-app="{{ page.slug }}" data-store="app_store" data-store-placement="app_hero">Download for iOS</a>{% endif %}
             {% if web_play_url %}<a class="button button--secondary" href="{{ web_play_url | relative_url }}" data-web-play-app="{{ page.slug }}" data-web-play-placement="app-hero"{% if web_play_desktop_only %} data-desktop-web-play hidden{% endif %}>Play on Web</a>{% endif %}
           </div>
@@ -41,6 +42,7 @@
         <figcaption>Gameplay screenshot.</figcaption>
       </figure>
       {% endif %}
+      {% if page.slug == "brain-trivia" %}{% include brain-trivia.html %}{% endif %}
       <div class="prose">{{ content }}</div>
       <section class="app-page__details" aria-labelledby="details-heading">
         <h2 id="details-heading">{% if page.slug == 'rate-your-mood' %}App details{% else %}Game details{% endif %}</h2>

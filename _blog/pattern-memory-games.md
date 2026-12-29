@@ -11,6 +11,8 @@ social_image: /img/screenshots/pattern-lock.png
 
 **A pattern game shows a route or group of positions and asks you to repeat it.** Some games gradually add more steps or shorten the viewing time. Pattern Lock: Brain Games also has a separate number-drawing mode on Android.
 
+[Play Pattern Memory in your browser]({{ '/play/pattern-memory/' | relative_url }}) to try five rounds on a 3×3 grid. Watch the tiles, then repeat the sequence at your own pace.
+
 <figure class="article-figure"><img src="{{ '/img/guides/pattern-route-practice.svg' | relative_url }}" alt="Illustrative numbered route joining four points around a square" loading="lazy" width="560" height="360"><figcaption>An illustrative four-point route for the paper exercise below, not an in-game screenshot.</figcaption></figure>
 
 <figure class="article-figure"><img src="{{ '/img/screenshots/pattern-lock.png' | relative_url }}" alt="Pattern Lock difficulty selection with Easy, Medium, and Hard options" loading="lazy" width="296" height="592"><figcaption>Easy, Medium, and Hard difficulty choices in Pattern Lock.</figcaption></figure>

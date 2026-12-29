@@ -1,0 +1,162 @@
+/* Loaded only on the collection page. */
+.premium { font-size:1rem; overflow-wrap:anywhere; --accent:#106952 }
+.premium .site-nav { position:static }
+.premium .content-width { width:min(100% - 32px,1100px) }
+.premium .site-nav__links a,.premium .button-group a,.premium .site-footer a { display:inline-flex; align-items:center; min-height:44px }
+.premium .site-footer a { max-width:100% }
+.premium [hidden] { display:none!important }
+.premium button,.premium summary { min-height:46px; font:inherit; font-weight:720; cursor:pointer; touch-action:manipulation }
+.premium button { border:0; background:transparent; color:var(--accent-dark); border-radius:10px; padding:9px 12px }
+.premium .button { background:var(--accent); border-radius:10px; text-align:center; padding:.8em 1.1em; line-height:1.35 }
+.premium .button--secondary { background:var(--ink) }
+.premium .button:hover { background:var(--accent-dark) }
+.premium :is(button,a,summary):focus-visible { outline:3px solid #a94904; outline-offset:3px }
+.premium .site-footer a:focus-visible { outline-color:white }
+.premium .intro { background:linear-gradient(115deg,#edfaf4,#eef6fc); padding:clamp(1.5rem,5vw,4rem) 0 }
+.premium .split,.premium .games { display:grid; gap:1.25rem; align-items:center }
+.premium h1 { font-size:clamp(2rem,5vw,3.95rem); line-height:1.08; text-wrap:balance }
+.premium .eyebrow { display:block; line-height:1.5; letter-spacing:.08em }
+.premium .intro p { max-width:47ch; font-size:1.1rem; line-height:1.5 }
+.premium .intro .note,.premium .note,.premium figcaption { color:#475966; font-size:.94rem; margin:.8rem 0 0 }
+.premium .art { width:100%; display:none }
+.premium .block { padding:clamp(2rem,4vw,3.75rem) 0 }
+.premium h2 { font-size:clamp(1.55rem,3vw,2.2rem); letter-spacing:-.025em }
+.premium .games { margin-top:1.5rem; align-items:stretch }
+.premium article { display:flex; flex-direction:column; padding:1.25rem; border-radius:20px; border:1px solid var(--line); box-shadow:0 6px 24px #172b3a0b }
+.premium article h3 { font-size:1.55rem }
+.premium article strong { font-size:.9rem; color:#455869 }
+.premium article button { margin-top:auto }
+.premium .diagram { background:#e0f6ed; color:#09664e; display:flex; align-items:center; justify-content:center; gap:7%; min-height:90px; border-radius:12px; margin-bottom:1.2rem }
+.diagram svg { width:15%; fill:currentColor }
+#focus-finder .diagram svg:nth-child(even) { color:#a74a14 }
+#rule-switcher .diagram { background:#fff0db }
+#rule-switcher .diagram svg:first-child,.tone-0 { color:#b82e35 }
+#rule-switcher .diagram svg:nth-child(2),.tone-1 { color:#2457b3 }
+.tone-2 { color:#09664e }
+#memory-flow .diagram { color:#614291; background:#f1ebfa }
+#memory-flow .diagram svg:nth-child(2) { color:#a12a63 }
+.premium .collection { background:var(--surface) }
+.premium .copy h3,.premium .faq h3,.premium details+h2 { margin-top:1.8rem }
+.premium .screens { display:flex; gap:4%; justify-content:center; text-align:center }
+.premium figure { margin:0; width:min(48%,204px) }
+.premium figure img { width:100%; height:auto; border-radius:14px; border:1px solid var(--line) }
+.premium .faq { max-width:780px }
+.premium details { border-bottom:1px solid var(--line); padding:.8rem 0 }
+.premium summary { padding:.6rem 0 }
+@media(min-width:52rem) {
+  .premium .split { grid-template-columns:1.25fr 1fr }
+  .premium .art { display:block }
+  .premium .games { grid-template-columns:repeat(3,minmax(0,1fr)) }
+}
+@media(max-width:51.99rem) {
+  .premium .split,.premium .games { max-width:580px }
+  .premium .intro .button { flex:1 1 100% }
+  .premium .diagram { min-height:68px }
+  .diagram svg { max-width:40px }
+}
+html:has(#preview[open]) { overflow:hidden }
+#preview { color:var(--ink); width:min(100% - 16px,490px); max-width:calc(100% - 16px); container-type:inline-size; max-height:94dvh; padding:clamp(12px,4vw,24px); border:0; border-radius:20px; text-align:center; overscroll-behavior:contain }
+#preview::backdrop { background:#102a3bd6 }
+#preview .tools { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap }
+#preview h2 { font-size:1.2rem; margin:0 }
+#preview h3 { font-size:1.12rem; line-height:1.4 }
+#stage { padding:1rem 0; min-height:160px; border-top:1px solid var(--line) }
+#stage:focus-visible { outline:2px solid var(--accent); outline-offset:2px }
+#preview svg { width:44px; max-width:100%; fill:currentColor; flex:none }
+#preview .example,.target { display:inline-flex; gap:5px; align-items:center; justify-content:center; flex-wrap:wrap }
+#preview .example svg,.target svg { width:28px; color:var(--accent) }
+#preview .choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:14px auto 0 }
+#preview .choices button,.piece { display:flex; align-items:center; flex-direction:column; justify-content:center; gap:6px; font-weight:700; line-height:1.3 }
+#preview .choices button { background:#f2f7f8; color:var(--ink); border:2px solid #899ca5; padding:8px 2px; position:relative }
+#preview .focus-finder { grid-template-columns:repeat(4,minmax(0,1fr)); max-width:332px }
+#preview .focus-finder button { height:clamp(48px,10svh,74px); padding:6px }
+#preview .focus-finder svg { width:min(78%,34px) }
+#preview button:is([aria-disabled],:disabled) { cursor:default }
+#preview .focus-finder button:is([aria-disabled],:disabled[aria-label*="found"]) { background:#bce9dc; border-color:var(--accent); font-size:14px; flex-direction:row; gap:0 }
+#preview .focus-finder button[aria-label*="found"] svg { width:60% }
+#preview .rule-switcher { grid-template-columns:repeat(3,minmax(0,1fr)) }
+#preview .rule-switcher button { font-size:.96rem; min-height:114px }
+#preview .memory-flow button { min-height:118px }
+#feedback { margin:0 0 8px; color:var(--accent-dark); min-height:3.2em; font-weight:700 }
+#preview #advance,#preview #restart,#finished>* { width:100% }
+@container (max-width:19rem) {
+  #preview .rule-switcher { grid-template-columns:1fr }
+  #preview .rule-switcher button { min-height:52px }
+  #preview .rule-switcher .piece { flex-direction:row }
+  #preview .rule-switcher svg { width:28px }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+#feedback:empty { margin-bottom:0 }
+#preview:is([data-phase=intro],[data-phase=done],[data-phase=reveal]) #feedback { display:none }
+#preview:is([data-phase=choose],[data-phase=feedback]) { min-height:min(92dvh,550px) }
+#preview .choices button:not(:disabled):not([aria-disabled]):hover { border-color:var(--accent); background:#e5f5f1 }
+#preview .choices button:disabled { opacity:1 }
+#preview .choices button { -webkit-text-fill-color:currentColor }
+#preview .piece { min-width:0; max-width:100% }
+@media(max-height:660px) {
+  #preview .focus-finder button { height:48px }
+  #stage { padding:.5rem 0 }
+}
+
+#meter { display:block; width:100%; height:10px; margin:6px 0; accent-color:var(--accent) }
+#preview[data-game-type=memory-flow]:is([data-phase=choose],[data-phase=feedback]) { min-height:min(90dvh,445px) }
+#preview .choices .answer { border:3px solid var(--accent); background:#e0f6ed }
+#preview[data-phase=feedback] #feedback { background:#e0f6ed; border-radius:10px; padding:.4rem }
+#preview[data-phase=done] #stage { min-height:auto }
+#preview[data-phase=done] h3 { color:var(--accent-dark); font-size:1.5rem }
+
+@container (max-width:14rem) {
+  #preview .memory-flow { grid-template-columns:1fr }
+  #preview .memory-flow button { flex-direction:row; min-height:62px }
+  #preview h2 { font-size:1rem }
+  #preview .tools { justify-content:center; gap:0 }
+  #preview #stage { padding:8px 0 }
+  #preview h3 { font-size:1rem; line-height:1.2; margin-bottom:6px }
+  #preview .choices { margin-top:8px }
+  #preview .focus-finder button { height:48px }
+}
+#preview button:disabled { -webkit-text-fill-color:currentColor }
+#preview[data-phase=feedback] .choices button { cursor:default }
+
+/* Leave the first launch button in view after following the hero link. */
+@media (max-width:360px) {
+  #previews { padding-top:1rem }
+  #previews .games { margin-top:1rem }
+  #previews > p { line-height:1.4 }
+}
+
+/* In short landscape screens keep the cue, feedback and board together.
+   The dialog remains scrollable at larger text sizes. */
+@media (min-width:540px) and (max-height:480px) {
+  #preview:is([data-phase=choose],[data-phase=feedback]) {
+    width:min(100% - 16px,700px);
+    padding:6px 10px;
+    min-height:min(94dvh,320px);
+  }
+  @container (min-width:30rem) {
+    #preview:is([data-phase=choose],[data-phase=feedback]) > :is(.tools,#stage,#meter,#feedback,#advance,#restart) {
+      width:calc(100% - 240px);
+      margin-inline:0;
+    }
+    #preview:is([data-phase=choose],[data-phase=feedback]) > button { display:block }
+    #preview .choices {
+      position:absolute;
+      top:50%;
+      right:10px;
+      transform:translateY(-50%);
+      width:228px;
+      margin:0;
+      gap:6px;
+    }
+    #preview .choices:not(.focus-finder) { grid-template-columns:1fr }
+    #preview .choices:not(.focus-finder) button { min-height:60px; flex-direction:row }
+    #preview .rule-switcher .piece,#preview #stage > .piece { flex-direction:row }
+    #preview .choices:not(.focus-finder) svg,#preview #stage > .piece svg { width:32px }
+    #preview #stage:has(.choices) { min-height:0; padding:4px 0 }
+    #preview #stage h3 { margin-bottom:0; line-height:1.2 }
+    #preview .target svg { width:24px }
+    #preview #meter { margin:0; height:6px }
+    #preview #feedback { min-height:0; line-height:1.25; margin:2px 0; padding:4px }
+    #preview #advance { padding:6px }
+  }
+}

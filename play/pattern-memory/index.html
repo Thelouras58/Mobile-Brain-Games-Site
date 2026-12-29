@@ -1,0 +1,49 @@
+---
+title: "Pattern Memory Game Online – Remember the Pattern | Mobile Brain Games"
+description: "Play a free pattern memory game online. Watch numbered tiles light up on a 3×3 grid, then repeat the sequence at your own pace through five rounds."
+permalink: /play/pattern-memory/
+---
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+{% include head.html %}
+<body class="pattern-page">
+  {% include nav.html %}
+  <main class="content-width">
+    <div class="practice">
+      <div>
+        <p class="eyebrow">Free browser game</p>
+        <h1>Pattern Memory</h1>
+        <p>Watch a sequence of highlighted tiles, then tap those tiles in the same order. Take as long as you like to answer.</p>
+        <p class="keys">Use keys 1–9 or Tab and Enter to play.</p>
+      </div>
+      <section id="practice" aria-label="Pattern Memory game" hidden>
+        <div class="round">
+          <strong id="round"></strong>
+          <button id="reset" type="button">Start over</button>
+        </div>
+        <div id="message" role="status" aria-atomic="true"></div>
+        <button id="action" type="button" class="button">Start game</button>
+        <div id="tiles" role="group" aria-label="Numbered tiles">
+          {% for n in (1..9) %}
+          <button type="button" aria-label="Tile {{ n }}">{{ n }}</button>
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+    <noscript><p>Turn on JavaScript to play, or try the example below on paper.</p></noscript>
+    <div class="prose content-width--narrow">
+      <h2>How to remember a pattern</h2>
+      <p>Number the rows from left to right, with 1, 2, 3 at the top and 7, 8, 9 at the bottom. Picture the path between the tiles. For example, if you see the top left, center and bottom right in turn, the answer is <strong>1 → 5 → 9</strong>. Starting at 9 traces the same diagonal in reverse, so the order matters.</p>
+      <p>Use the numbered keys while the board has focus, or move between tiles with Tab and press Enter. Each new round adds one step, from three tiles to seven. If you miss a step, watch the same pattern again. No account, ads or countdown here.</p>
+      <p>For more ideas, try these <a href="{{ '/blog/pattern-memory-games/' | relative_url }}">five pattern memory challenges</a>.</p>
+      <h2>Looking for Pattern Lock on Android?</h2>
+      <p>This browser practice game is separate from <a href="{{ '/games/pattern-lock-brain-games/' | relative_url }}">Pattern Lock: Brain Games</a>. The Android app includes pattern and number puzzles, supports offline play and contains ads.</p>
+      {% assign app = site.posts | where: "slug", "pattern-lock-brain-games" | first %}
+      <a class="button" href="{{ app.download }}" target="_blank" rel="noopener noreferrer" data-store-app="{{ app.slug }}" data-store="google_play" data-store-placement="content_link" data-google-play-app="{{ app.slug }}" data-google-play-placement="content-link">Get Pattern Lock on Google Play</a>
+    </div>
+  </main>
+  {% include footer.html %}
+  {% include js.html %}
+  <script src="{{ '/js/pattern-memory.js' | relative_url }}"></script>
+</body>
+</html>
