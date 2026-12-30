@@ -5,3 +5,8 @@ body { font-size: 1rem; overflow-wrap: anywhere; }
 .site-nav__brand, .site-nav__links, .content-width { min-width: 0; }
 .site-nav__inner, .site-nav__links { flex-wrap: wrap; }
 .prose code { white-space: normal; }
+.policy-choice { padding: 1rem; border: 1px solid currentColor; border-radius: 1rem; margin-bottom: 2rem; }
+.policy-choice h2 { margin-top: 0; }
+.policy-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.policy-actions button { flex: 1 1 14rem; min-width: 0; padding: .85rem; background: transparent; color: inherit; border: 2px solid currentColor; border-radius: .6rem; font: inherit; cursor: pointer; }
+.policy-actions button:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }

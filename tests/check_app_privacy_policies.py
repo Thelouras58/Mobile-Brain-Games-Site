@@ -1,4 +1,4 @@
-"""Assert selected rendered app privacy routes cannot load tracking.
+"""Assert selected rendered app privacy routes defer optional measurement.
 
 Run against Jekyll's output after build; other marketing pages must retain
 existing analytics integration and remain canonical. No external requests.
@@ -46,20 +46,23 @@ def check_policy(root: Path, slug: str) -> None:
     }
     assert "GitHub Pages" in html and "hello@mobilebraingames.com" in html
     csp = next(a["content"] for tag, a in tags if tag == "meta" and a.get("http-equiv") == "Content-Security-Policy")
-    assert all(x in csp.split("; ") for x in ("default-src 'self'", "script-src 'none'", "connect-src 'none'", "frame-src 'none'"))
+    assert all(x in csp.split("; ") for x in ("default-src 'self'", "script-src 'self' https://www.googletagmanager.com", "frame-src 'none'"))
     assert any(tag == "meta" and a.get("name") == "referrer" and a.get("content") == "no-referrer" for tag, a in tags)
     for tag, a in tags:
         assert not any(key.startswith("on") for key in a), (tag, a)
         assert tag not in {"iframe", "object", "embed", "form", "base"}, (tag, a)
         assert not (tag == "meta" and a.get("http-equiv", "").lower() == "refresh"), a
         if tag == "script":
-            assert a.get("type") == "application/ld+json" and "src" not in a, a
+            assert (a.get("type") == "application/ld+json" and "src" not in a) or a.get("src") == "/privacy/policy-choice.js", a
         if tag == "link" and a.get("rel") not in {"canonical", "alternate"}:
             assert a.get("rel") in {"stylesheet", "icon"} and same_origin_resource(a.get("href", "")), a
         for attribute in ("src", "srcset", "poster", "data"):
             if attribute in a:
                 assert same_origin_resource(a[attribute]), (tag, a)
-    assert not re.search(r"googletagmanager|google-analytics|doubleclick|gtag\s*\(|android-smart-banner\.js|motion\.js", html, re.I)
+    assert not re.search(r"googletagmanager.com/gtag|doubleclick|gtag\s*\(|android-smart-banner\.js|motion\.js", html, re.I)
+    assert html.count('/privacy/policy-choice.js') == 1
+    assert 'data-allow' in html and 'data-deny' in html
+    assert 'Before publication' not in html and 'actual publication date' not in html
     for stylesheet in ("style.css", "privacy/app-policy.css"):
         css = (root / stylesheet).read_text(encoding="utf-8")
         assert not re.search(r"@import\s|url\(\s*['\"]?(?:https?:|//)", css, re.I), stylesheet

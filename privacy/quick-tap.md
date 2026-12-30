@@ -3,20 +3,22 @@ layout: page
 title: "Quick Tap Privacy Policy"
 description: "How Quick Tap handles local game data, advertising, optional usage analytics, and your privacy choices."
 permalink: /privacy/quick-tap/
-privacy_no_tracking: true
+policy_analytics_choice: true
 ---
+
+{% include policy-choice.html %}
 
 Mobile Brain Games, operated by Konstantinos Panagiotis Thelouras in Greece, provides the app **Brain Game: Focus & Reaction**, known as Quick Tap on this site. This policy explains how the Android app handles information across its versions. You can contact us at [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com).
 
-**Last updated: [actual publication date]**
+**Last reviewed on 30 December 2026**
 
 ## Age and game data
 
 Quick Tap is intended for people aged 13 and older. You do not need an account or payment to play.
 
-In Android versions with the optional age question, your birth month and year are checked on your device to determine whether you are eligible for optional usage analytics and advertising. You can skip the question. The app does not save or send your birth month or year. It keeps only the local eligibility result, outside normal Android backup. If you are under 18 or your age is unknown, these versions do not enable optional usage analytics or request ads. You can still play every game mode.
+In Android versions with the optional age question, your birth month and year are checked on your device to determine whether you are eligible for optional usage analytics and advertising. You can skip the question. The app does not save or send your birth month or year. It keeps only the local eligibility result, outside normal Android backup. If you are under 18 or your age is unknown, these versions do not enable optional usage analytics or request ads. You can still play every game mode. The Google Mobile Ads library includes an Android startup component. The app defers ad measurement and does not initiate an ad request on the skipped or underage path. This restriction on ad requests does not imply that every SDK component is absent or that Android never makes network connections.
 
-Your game progress, scores, mode choices, reaction-time history and tutorial preferences are kept on your device. Normal device backup or transfer settings may preserve these game records. Quick Tap does not send detailed scores, individual taps or reaction-time records as custom Analytics events. You can remove local game data by clearing the app's storage or uninstalling it; device backups and previously transmitted data are separate.
+Your game progress, scores, mode choices, reaction-time history and tutorial preferences are kept on your device. Normal device backup or transfer settings may preserve these game records. In the version with the new backup rules, Android backup and device transfer allow only game preferences and history. Analytics queues and the local age and analytics decisions are excluded. Quick Tap does not send detailed scores, individual taps or reaction-time records as custom Analytics events. You can remove local game data by clearing the app's storage or uninstalling it; device backups and previously transmitted data are separate.
 
 ## Optional usage analytics
 
@@ -36,7 +38,7 @@ Quick Tap uses Google AdMob to support free gameplay. Google and its configured 
 
 Advertising consent and usage analytics are separate choices. The app uses Google's User Messaging Platform (UMP) to request applicable advertising consent and show privacy choices when required. Use **Privacy choices** when available to review the purposes and partners presented by the consent interface and change your choices. Depending on the applicable consent settings and provider rules, limited or non-personalized advertisements may still be available. The existence of a Usage analytics setting does not imply consent to personalized advertising.
 
-Earlier versions of Quick Tap use this advertising integration without the newer age eligibility check and the separate optional analytics control. The adult eligibility restriction described above applies only to Android versions that include the age question; we do not claim that protection for earlier installed versions. Please keep your app up to date.
+Earlier versions of Quick Tap, including 1.3.0 (code 25), use this advertising integration without the newer age eligibility check and the separate optional analytics control. The adult eligibility restriction described above applies only to Android versions that include the age question; we do not claim that protection for earlier installed versions. Please keep your app up to date.
 
 ## Service providers, transfers and retention
 
@@ -52,7 +54,7 @@ Contact [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com) with a q
 
 ## This privacy-policy page
 
-This specific website page does not load advertising or analytics tags. It is hosted on GitHub Pages, which records and stores visitor IP addresses for security purposes. Ordinary hosting requests are separate from the app's optional usage analytics. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Other website pages and services may have different privacy practices.
+For this policy page, optional Google Analytics is off unless an adult chooses Allow for this visit. Google may process session cookie identifiers, page views, interactions, browser and device details and approximate region to help us measure website use. Advertising consent is denied. Use Decline / withdraw above to stop future measurement on this page. Withdrawal cannot undo earlier processing. Your choice does not affect the app or other pages. See [Google’s privacy policy](https://policies.google.com/privacy). It is hosted on GitHub Pages, which records and stores visitor IP addresses for security purposes. Ordinary hosting requests are separate from the app's optional usage analytics. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Other website pages and services may have different privacy practices.
 
 ## Changes to this policy
 

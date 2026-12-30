@@ -6,7 +6,7 @@ namespace :site do
   end
 
   task :validate do
-    sh "node --test tests/flame-player.test.cjs tests/premium.test.cjs"
+    sh "node --test tests/flame-player.test.cjs tests/premium.test.cjs tests/policy-choice.test.cjs"
     sh "python3 -m unittest tests/test_check_site.py"
     sh "python3 scripts/check_site.py --site _site"
     sh "python3 tests/check_app_privacy_policies.py"

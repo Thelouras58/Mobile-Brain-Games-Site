@@ -1,4 +1,4 @@
-{% unless page.privacy_no_tracking %}{% include analytics.html %}
+{% if page.policy_analytics_choice %}<script defer src="/privacy/policy-choice.js"></script>{% else %}{% include analytics.html %}
 <script defer src="{{ '/js/android-smart-banner.js' | relative_url }}"></script>
 <script defer src="{{ '/js/motion.js' | relative_url }}"></script>
-{% endunless %}
+{% endif %}

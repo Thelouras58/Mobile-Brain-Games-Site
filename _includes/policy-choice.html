@@ -1,0 +1,10 @@
+<section class="policy-choice" data-policy-choice aria-labelledby="policy-heading">
+  <h2 id="policy-heading">Optional website analytics</h2>
+  <p>Adults only. Allow Google Analytics for this visit to help us measure page use? Google can receive browser and device details, approximate region, session cookies and interactions. This is separate from the game. Decline or withdraw here at any time. The full policy is available either way.</p>
+  {% if page.url == '/privacy/quick-maths/' %}<p lang="el">Μόνο για ενήλικες. Επιτρέπετε στο Google Analytics να μετρήσει τη χρήση αυτής της σελίδας για τη συγκεκριμένη επίσκεψη; Η Google μπορεί να λάβει στοιχεία συσκευής και προγράμματος περιήγησης, κατά προσέγγιση περιοχή, cookie συνεδρίας και αλληλεπιδράσεις. Η επιλογή είναι ανεξάρτητη από το παιχνίδι. Η πολιτική διαβάζεται και χωρίς συγκατάθεση.</p>{% endif %}
+  <div class="policy-actions">
+    <button type="button" data-deny>Decline / withdraw{% if page.url == '/privacy/quick-maths/' %} · Άρνηση / ανάκληση{% endif %}</button>
+    <button type="button" data-allow>Adult · Allow{% if page.url == '/privacy/quick-maths/' %} · Ενήλικας · Αποδοχή{% endif %}</button>
+  </div>
+  <p role="status">Off · Ανενεργά</p>
+</section>

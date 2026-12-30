@@ -3,8 +3,10 @@ layout: page
 title: "Quick Maths / Mimi’s Garden Privacy Policy"
 description: "Privacy information for Quick Maths and Mimi’s Garden, including local progress, children’s privacy and parent contact."
 permalink: /privacy/quick-maths/
-privacy_no_tracking: true
+policy_analytics_choice: true
 ---
+
+{% include policy-choice.html %}
 
 [English](#english) · [Ελληνικά](#ellinika)
 
@@ -12,12 +14,12 @@ privacy_no_tracking: true
 
 ## English {#english}
 
-**Last updated: [actual publication date]**
+**Last reviewed on 30 December 2026**
 
 This policy explains how the Quick Maths Android game (also known as
-Quick Maths: Kids Brain Game) and its Mimi’s Garden experience handle
+Quick Maths: Timed Puzzles) and its Mimi’s Garden experience handle
 privacy. The Android package is `mobile.brain.games.quickmaths`. The
-developer is Konstantinos Panagiotis Thelouras (Mobile Brain Games).
+developer and controller is Konstantinos Panagiotis Thelouras (Mobile Brain Games), Greece.
 Privacy contact: **hello@mobilebraingames.com**.
 
 Quick Maths and Mimi’s Garden are the same app. The section describing
@@ -100,8 +102,7 @@ them. If you choose to post an app review, Google Play manages that
 interaction; please do not include personal details about children.
 
 If an adult opens this privacy-policy page, their browser connects
-to the website independently of the game. This specific page does
-not load advertising or analytics tags. The page is hosted on
+to the website independently of the game. For this policy page, optional Google Analytics is off unless an adult chooses Allow for this visit. Google may process session cookie identifiers, page views, interactions, browser and device details and approximate region to help us measure website use. Advertising consent is denied. Use Decline / withdraw above to stop future measurement on this page. Withdrawal cannot undo earlier processing. Your choice does not affect the app or other pages. See [Google’s privacy policy](https://policies.google.com/privacy). The page is hosted on
 GitHub Pages, which records and stores visitor IP addresses for
 security purposes. Ordinary hosting requests are separate from
 the app’s offline gameplay. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
@@ -144,13 +145,13 @@ page before the changed practices apply.
 
 ## Ελληνικά {#ellinika}
 
-**Τελευταία ενημέρωση: [πραγματική ημερομηνία δημοσίευσης]**
+**Τελευταίος έλεγχος στις 30 Δεκεμβρίου 2026**
 
 Η πολιτική αυτή εξηγεί πώς η εφαρμογή Quick Maths για Android (γνωστή
-και ως Quick Maths: Kids Brain Game), μαζί με τη νέα εμπειρία «Ο κήπος
+και ως Quick Maths: Timed Puzzles), μαζί με τη νέα εμπειρία «Ο κήπος
 της Μίμι», χειρίζεται το απόρρητο. Το αναγνωριστικό της εφαρμογής είναι
-`mobile.brain.games.quickmaths`. Δημιουργός είναι ο Konstantinos
-Panagiotis Thelouras (Mobile Brain Games). Επικοινωνία για το
+`mobile.brain.games.quickmaths`. Δημιουργός και υπεύθυνος επεξεργασίας είναι ο Konstantinos
+Panagiotis Thelouras (Mobile Brain Games), Ελλάδα. Επικοινωνία για το
 απόρρητο: **hello@mobilebraingames.com**.
 
 Το Quick Maths και ο κήπος της Μίμι είναι η ίδια εφαρμογή. Η περιγραφή
@@ -242,8 +243,7 @@ Console, όπως αριθμούς λήψεων, εγκαταστάσεων κα
 
 Αν ένας ενήλικας ανοίξει αυτή τη σελίδα πολιτικής απορρήτου, το
 πρόγραμμα περιήγησης συνδέεται με τον ιστότοπο ανεξάρτητα από το
-παιχνίδι. Η συγκεκριμένη σελίδα δεν φορτώνει ετικέτες διαφήμισης ή
-στατιστικών. Φιλοξενείται στο GitHub Pages, που καταγράφει και διατηρεί
+παιχνίδι. Στη συγκεκριμένη σελίδα το Google Analytics είναι ανενεργό εκτός αν ένας ενήλικας επιλέξει αποδοχή για τη συγκεκριμένη επίσκεψη. Για τη μέτρηση της χρήσης του ιστοτόπου η Google μπορεί να επεξεργαστεί αναγνωριστικά cookie συνεδρίας, προβολές, αλληλεπιδράσεις, στοιχεία συσκευής και προγράμματος περιήγησης και κατά προσέγγιση περιοχή. Η συγκατάθεση για διαφημίσεις παραμένει απενεργοποιημένη. Η επιλογή «Άρνηση / ανάκληση» σταματά τη μέτρηση στη σελίδα αυτή. Δεν αναιρεί την προηγούμενη επεξεργασία και δεν επηρεάζει το παιχνίδι ή άλλες σελίδες. Φιλοξενείται στο GitHub Pages, που καταγράφει και διατηρεί
 τη διεύθυνση IP των επισκεπτών για λόγους ασφαλείας. Οι αιτήσεις
 προς την υπηρεσία φιλοξενίας είναι ξεχωριστές από το παιχνίδι που
 λειτουργεί χωρίς σύνδεση. Δείτε την
