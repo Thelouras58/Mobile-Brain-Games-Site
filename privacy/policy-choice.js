@@ -11,13 +11,22 @@
   let active = false;
   function stop() {
     state.textContent = off;
-    if (!active) return;
+    const wasActive = active;
     active = false;
-    window['ga-disable-' + id] = true;
-    for (const item of document.cookie.split(';')) {
-      const key = item.split('=')[0].trim();
-      if (/^mbgpolicy_/.test(key)) document.cookie = key + '=; Max-Age=0; Path=' + path + '; SameSite=Lax; Secure';
+    if (wasActive) window['ga-disable-' + id] = true;
+    // A visit can end before its session cookies expire. A later decline
+    // should clear this path's analytics cookies even if the tag is absent.
+    try {
+      for (const item of document.cookie.split(';')) {
+        const key = item.split('=')[0].trim();
+        if (/^mbgpolicy_ga(?:_[A-Za-z0-9]+)?$/.test(key)) {
+          document.cookie = key + '=; Max-Age=0; Path=' + path + '; SameSite=Lax; Secure';
+        }
+      }
+    } catch {
+      // Storage can be blocked after opt-in. Still unload the tag below.
     }
+    if (!wasActive) return;
     // Fully unload the vendor library on withdrawal.
     location.reload();
   }
@@ -27,6 +36,12 @@
   deny.addEventListener('click', stop);
   allow.addEventListener('click', () => {
     if (active) return;
+    try {
+      void document.cookie;
+    } catch {
+      state.textContent = 'Unavailable · Μη διαθέσιμα';
+      return;
+    }
     active = true;
     allow.disabled = true;
     state.textContent = 'Allowed for this visit · Επιτρέπονται για αυτή την επίσκεψη';
