@@ -1,0 +1,13 @@
+      <section id="practice" aria-label="{{ t.pattern | default: 'Pattern Memory game' }}" {% if t %}data-messages="{{ t.messages | jsonify | escape }}"{% endif %} hidden>
+        <div class="round">
+          <strong id="round"></strong>
+          <button id="reset" type="button">{{ t.reset | default: 'Start over' }}</button>
+        </div>
+        <div id="message" role="status" aria-atomic="true"></div>
+        <button id="action" type="button" class="button">{{ t.start | default: 'Start game' }}</button>
+        <div id="tiles" role="group" aria-label="{{ t.tiles | default: 'Numbered tiles' }}">
+          {% for n in (1..9) %}
+          <button type="button" aria-label="{{ t.tile | default: 'Tile' }} {{ n }}">{{ n }}</button>
+          {% endfor %}
+        </div>
+      </section>

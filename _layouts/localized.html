@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+{% include head.html %}
+{% assign t = site.data.play_languages[page.lang] %}
+{% assign prefix = page.lang | downcase | prepend: '/' %}
+<body class="localized{% if page.pilot == 'pattern' %} pattern-page{% endif %}">
+  <header class="content-width">
+    <a class="site-nav__brand" href="{{ '/' | relative_url }}" lang="en">{{ site.title }}</a>
+    {% include play-languages.html %}
+  </header>
+  <main class="content-width">
+    {% if page.pilot == 'pattern' %}
+      {% assign slug = 'pattern-lock-brain-games' %}
+      {% assign other = '/games/brain-trivia/' %}
+      <div class="practice">
+        <div>
+          <p class="eyebrow">{{ t.eyebrow }}</p>
+          <h1>{{ t.pattern }}</h1>
+          <p>{{ t.intro }}</p>
+          <p class="keys">{{ t.keys }}</p>
+        </div>
+        {% include pattern-board.html %}
+      </div>
+      <noscript><p>{{ t.nojs }}</p></noscript>
+      <div class="prose content-width--narrow">
+        <h2>{{ t.how }}</h2>
+        <p>{{ t.example }}</p>
+        <p>{{ t.steps }}</p>
+      </div>
+      <script src="{{ '/js/pattern-memory.js' | relative_url }}"></script>
+    {% else %}
+      {% assign slug = 'brain-trivia' %}
+      {% assign other = '/play/pattern-memory/' %}
+      {% assign app = site.posts | where: 'slug', slug | first %}
+      <h1>{{ t.quiz }}</h1>
+      <p>{{ t.instructions }}</p>
+      {% include localized-quiz.html %}
+    {% endif %}
+    {% assign app = site.posts | where: 'slug', slug | first %}
+    <div class="prose content-width--narrow">
+      <h2>{{ t.android }}</h2>
+      {% if page.pilot == 'quiz' %}
+        <p>{{ t.quizApp }}</p>
+        <p>{{ t.disclaimer }}</p>
+      {% else %}
+        <p>{{ t.app }}</p>
+      {% endif %}
+      <a class="button" href="{{ app.download }}" rel="noreferrer">{% if page.pilot == 'quiz' %}{{ t.quizStore }}{% else %}{{ t.store }}{% endif %}</a>
+      <h2>{{ t.more }}</h2>
+      <a href="{{ prefix | append: other | relative_url }}">{% if page.pilot == 'quiz' %}{{ t.pattern }}{% else %}{{ t.quiz }}{% endif %}</a>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="content-width">
+    <a href="{{ '/games/' | relative_url }}">{{ t.games }}</a> ·
+    <a href="{{ app.privacy_policy_url | relative_url }}">{{ t.privacy }}</a>
+  </div></footer>
+</body>
+</html>

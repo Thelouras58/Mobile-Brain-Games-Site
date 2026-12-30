@@ -1,6 +1,7 @@
 ---
 title: "Pattern Memory Game Online – Remember the Pattern | Mobile Brain Games"
 description: "Play a free pattern memory game online. Watch numbered tiles light up on a 3×3 grid, then repeat the sequence at your own pace through five rounds."
+pilot: pattern
 permalink: /play/pattern-memory/
 ---
 <!doctype html>
@@ -9,6 +10,7 @@ permalink: /play/pattern-memory/
 <body class="pattern-page">
   {% include nav.html %}
   <main class="content-width">
+    {% include play-languages.html %}
     <div class="practice">
       <div>
         <p class="eyebrow">Free browser game</p>
@@ -16,19 +18,7 @@ permalink: /play/pattern-memory/
         <p>Watch a sequence of highlighted tiles, then tap those tiles in the same order. Take as long as you like to answer.</p>
         <p class="keys">Use keys 1–9 or Tab and Enter to play.</p>
       </div>
-      <section id="practice" aria-label="Pattern Memory game" hidden>
-        <div class="round">
-          <strong id="round"></strong>
-          <button id="reset" type="button">Start over</button>
-        </div>
-        <div id="message" role="status" aria-atomic="true"></div>
-        <button id="action" type="button" class="button">Start game</button>
-        <div id="tiles" role="group" aria-label="Numbered tiles">
-          {% for n in (1..9) %}
-          <button type="button" aria-label="Tile {{ n }}">{{ n }}</button>
-          {% endfor %}
-        </div>
-      </section>
+      {% include pattern-board.html %}
     </div>
     <noscript><p>Turn on JavaScript to play, or try the example below on paper.</p></noscript>
     <div class="prose content-width--narrow">

@@ -1,0 +1,14 @@
+{% assign current = page.lang | default: 'en' %}
+{% if page.pilot == 'pattern' %}{% assign route = '/play/pattern-memory/' %}{% else %}{% assign route = '/games/brain-trivia/' %}{% endif %}
+{% unless include.head %}<nav class="play-languages" aria-label="{{ site.data.play_languages[current].language }}">{% endunless %}
+{% for pair in site.data.play_languages %}
+  {% assign code = pair[0] %}
+  {% assign path = route %}
+  {% unless code == 'en' %}{% assign path = code | downcase | prepend: '/' | append: route %}{% endunless %}
+  {% if include.head %}
+    <link rel="alternate" hreflang="{{ code }}" href="{{ path | absolute_url }}">
+  {% else %}
+    <a lang="{{ code }}" hreflang="{{ code }}" href="{{ path | relative_url }}"{% if current == code %} aria-current="page"{% endif %}>{{ pair[1].name }}</a>
+  {% endif %}
+{% endfor %}
+{% if include.head %}<link rel="alternate" hreflang="x-default" href="{{ route | absolute_url }}">{% else %}</nav>{% endif %}

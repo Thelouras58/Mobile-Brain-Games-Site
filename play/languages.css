@@ -1,0 +1,25 @@
+html:has(.localized){scroll-behavior:auto}
+.play-languages{display:flex;flex-wrap:wrap;align-items:center;gap:0 1rem;margin-bottom:.75rem;font-size:.94rem}
+.play-languages a,.localized footer a,.localized summary{display:inline-flex;align-items:center;min-height:44px}
+.play-languages [aria-current]{text-decoration:none;font-weight:800;color:var(--ink)}
+.localized{overflow-wrap:anywhere}
+.localized header{display:flex;align-items:center;justify-content:space-between;gap:0 1rem;flex-wrap:wrap;padding-top:.5rem;border-bottom:1px solid var(--line)}
+.localized .site-nav__brand{display:flex;align-items:center;min-height:44px}
+.localized .play-languages{margin:0}
+.localized main{max-width:46rem;padding-block:1.5rem 4rem}
+.localized h1{font-size:clamp(1.8rem,4vw,3rem)}
+.localized .prose{margin:2rem auto 0}
+.localized .sampler h2{font-size:clamp(1.12rem,3vw,1.4rem);line-height:1.35}
+.localized .quiz-round.interactive:has(.current:last-child) .quiz-step:not(.current){display:none}
+.localized .quiz-step [role=status]:not(:empty){border-left:4px solid var(--accent);padding-left:.75rem}
+.localized .quiz-step [role=status] p{margin:.4rem 0}
+.localized .quiz-step [role=status]{min-height:0;margin-block:1rem}
+.localized .quiz-step .button{min-height:44px;white-space:normal}
+.localized summary{cursor:pointer;color:var(--accent-dark);text-decoration:underline}
+.localized .practice>*{min-width:0}
+.localized #message{min-height:4.05em}
+.localized :focus-visible,.play-languages a:focus-visible{outline:3px solid #b54c00;outline-offset:3px}
+@media(max-width:380px){
+  .play-languages{display:grid;grid-template-columns:auto auto;justify-content:space-between;column-gap:.6rem}
+  .localized header .play-languages{width:100%}
+}

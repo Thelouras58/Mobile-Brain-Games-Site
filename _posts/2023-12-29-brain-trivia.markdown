@@ -1,5 +1,6 @@
 ---
 layout: app
+pilot: quiz
 title: "Brain Trivia: Android Quiz Game"
 app_name: "Brain Trivia"
 home_order: 7

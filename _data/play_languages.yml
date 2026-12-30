@@ -1,0 +1,219 @@
+en:
+  name: English
+  language: Language
+el:
+  name: Ελληνικά
+  language: Γλώσσα
+  games: Όλα τα παιχνίδια (αγγλικά)
+  more: Δοκίμασε επίσης
+  android: Για Android
+  privacy: Πολιτική απορρήτου (αγγλικά)
+  pattern: Θυμήσου τη σειρά
+  eyebrow: Παιχνίδι μνήμης με μοτίβα
+  intro: Παρακολούθησε τα τετράγωνα που φωτίζονται. Όταν έρθει η σειρά σου, πάτησέ τα με την ίδια σειρά. Έχεις όσο χρόνο θέλεις.
+  keys: Με το πληκτρολόγιο, χρησιμοποίησε τα πλήκτρα 1–9 ή Tab και Enter.
+  reset: Από την αρχή
+  start: Έναρξη
+  tiles: Αριθμημένα τετράγωνα
+  tile: Τετράγωνο
+  nojs: Ενεργοποίησε τη JavaScript για να παίξεις ή δοκίμασε το παράδειγμα σε χαρτί.
+  how: Πώς να θυμάσαι τη σειρά
+  example: Φαντάσου μια γραμμή που ενώνει τα τετράγωνα. Αν φωτιστούν πρώτα η πάνω αριστερή γωνία, μετά το κέντρο και τέλος η κάτω δεξιά γωνία, η σωστή σειρά είναι 1 → 5 → 9. Με το 9 → 5 → 1 διασχίζεις την ίδια διαγώνιο ανάποδα.
+  steps: Ξεκινάς με τρία τετράγωνα. Σε κάθε γύρο προστίθεται ένα, μέχρι να φτάσεις τα επτά. Αν κάνεις λάθος, μπορείς να ξαναδείς το ίδιο μοτίβο. Δεν χρειάζεται λογαριασμός.
+  app: 'Το Pattern Lock: Brain Games είναι ξεχωριστό παιχνίδι για Android που συνδυάζει μοτίβα και αριθμητικούς γρίφους. Παίζεται και εκτός σύνδεσης και περιέχει διαφημίσεις.'
+  store: Pattern Lock στο Google Play
+  messages:
+    round: Γύρος {n} από {total}
+    ready: Δες το μοτίβο και μετά επανάλαβέ το.
+    watch: Παρακολούθησε · {n} τετράγωνα
+    watching: Παρακολούθησε…
+    recall: Σειρά σου · {n} τετράγωνα
+    again: Δες το ξανά
+    lit: Πρόσεξε το {n}
+    error: Στο βήμα {n} πάτησες το {pick} αντί για το {target}. Δοκίμασε ξανά.
+    retry: Ξανά ο ίδιος γύρος
+    turn: Σειρά σου
+    complete: Ολοκλήρωσες και τους πέντε γύρους!
+    matched: Σωστό μοτίβο!
+    replay: Παίξε ξανά
+    next: Επόμενος γύρος
+  quiz: Κουίζ για τον εγκέφαλο
+  instructions: Διάλεξε μία από τις τέσσερις απαντήσεις σε κάθε ερώτηση. Θα δεις αμέσως την εξήγηση και την πηγή. Δεν υπάρχει χρονόμετρο.
+  question: Ερώτηση
+  of: από
+  reveal: Δες την απάντηση
+  quizStore: Brain Trivia στο Google Play
+  quizApp: Στο Brain Trivia για Android θα βρεις ερωτήσεις για την ανατομία του εγκεφάλου, τους νευρώνες και τις γνωστικές λειτουργίες. Διάλεξε ένα από τα τρία επίπεδα δυσκολίας. Η εφαρμογή δεν περιέχει διαφημίσεις.
+  disclaimer: Το κουίζ είναι παιχνίδι γνώσεων και δεν παρέχει ιατρικές συμβουλές.
+  feedback:
+    next: Επόμενη ερώτηση
+    results: Δες το αποτέλεσμα
+    total: Σωστές απαντήσεις
+    right: Σωστά!
+    wrong: Δεν είναι σωστό.
+  questions:
+  - prompt: Ποιο τμήμα του εγκεφάλου βοηθά στη διατήρηση της ισορροπίας και στον συντονισμό των κινήσεων;
+    choices:
+    - Αμυγδαλή
+    - Παρεγκεφαλίδα
+    - Υποθάλαμος
+    - Μεσολόβιο
+    explanation: Η παρεγκεφαλίδα αξιοποιεί πληροφορίες από τις αισθήσεις για να προσαρμόζει τις κινήσεις σου και να σε βοηθά να κρατάς την ισορροπία σου.
+  - prompt: Τι είναι ένας νευροδιαβιβαστής;
+    choices:
+    - Λοβός του εγκεφάλου
+    - Προστατευτική μεμβράνη
+    - Αισθητηριακός υποδοχέας
+    - Χημικός αγγελιοφόρος
+    explanation: Ο νευρώνας απελευθερώνει νευροδιαβιβαστές σε ένα μικροσκοπικό κενό, τη συναπτική σχισμή. Οι νευροδιαβιβαστές συνδέονται με υποδοχείς του γειτονικού κυττάρου.
+  - prompt: Ποιο νεύρο μεταφέρει οπτικά σήματα από τον αμφιβληστροειδή στον εγκέφαλο;
+    choices:
+    - Οπτικό νεύρο
+    - Ακουστικό νεύρο
+    - Πνευμονογαστρικό νεύρο
+    - Προσωπικό νεύρο
+    explanation: Τα φωτοευαίσθητα κύτταρα του αμφιβληστροειδούς μετατρέπουν το φως σε ηλεκτρικά σήματα. Το οπτικό νεύρο τα μεταφέρει στον εγκέφαλο.
+pt-BR:
+  name: Português (Brasil)
+  language: Idioma
+  games: Todos os jogos (em inglês)
+  more: Jogue também
+  android: Para Android
+  privacy: Política de privacidade (em inglês)
+  pattern: Repita a sequência
+  eyebrow: Jogo de memória online
+  intro: Observe as casas que se acendem. Na sua vez, toque nelas na mesma ordem. Responda no seu ritmo.
+  keys: No teclado, use as teclas de 1 a 9 ou Tab e Enter.
+  reset: Recomeçar
+  start: Começar
+  tiles: Casas numeradas
+  tile: Casa
+  nojs: Ative o JavaScript para jogar ou faça o exemplo no papel.
+  how: Como memorizar a sequência
+  example: Imagine um caminho entre as casas. Se acenderem o canto superior esquerdo, o centro e o canto inferior direito, nessa ordem, a resposta é 1 → 5 → 9. Se começar pelo 9 e seguir até o 1, você percorre a mesma diagonal ao contrário.
+  steps: A primeira rodada tem três casas. A cada rodada, a sequência ganha mais uma, até chegar a sete. Se errar, veja a mesma sequência de novo. Não precisa de cadastro.
+  app: 'Pattern Lock: Brain Games é outro jogo, com desafios de padrões e números para Android. Funciona offline e contém anúncios.'
+  store: Ver Pattern Lock no Google Play
+  messages:
+    round: Rodada {n} de {total}
+    ready: Observe e depois repita a sequência.
+    watch: Observe · {n} casas
+    watching: Observe…
+    recall: Sua vez · {n} casas
+    again: Ver de novo
+    lit: Observe a casa {n}
+    error: No passo {n}, você escolheu {pick} em vez de {target}. Tente de novo.
+    retry: Repetir rodada
+    turn: Sua vez
+    complete: Você completou as cinco rodadas!
+    matched: Sequência correta!
+    replay: Jogar de novo
+    next: Próxima rodada
+  quiz: Quiz sobre o cérebro
+  instructions: Escolha uma das quatro alternativas em cada pergunta. Você verá a explicação e a fonte logo depois de responder. Não há limite de tempo.
+  question: Pergunta
+  of: de
+  reveal: Ver resposta
+  quizStore: Ver Brain Trivia no Google Play
+  quizApp: O Brain Trivia para Android traz perguntas sobre anatomia do cérebro, neurônios e habilidades cognitivas. Escolha entre os níveis fácil, médio e difícil. O aplicativo não tem anúncios.
+  disclaimer: Este quiz é um passatempo e não substitui orientações médicas.
+  feedback:
+    next: Próxima pergunta
+    results: Ver resultado
+    total: Acertos
+    right: Resposta certa!
+    wrong: Não foi dessa vez.
+  questions:
+  - prompt: Qual parte do cérebro ajuda a manter o equilíbrio e a coordenar os movimentos?
+    choices:
+    - Amígdala
+    - Cerebelo
+    - Hipotálamo
+    - Corpo caloso
+    explanation: O cerebelo usa informações dos sentidos para ajustar os movimentos e ajudar você a manter o equilíbrio.
+  - prompt: O que é um neurotransmissor?
+    choices:
+    - Um lobo cerebral
+    - Uma membrana protetora
+    - Um receptor sensorial
+    - Um mensageiro químico
+    explanation: O neurônio libera essas substâncias em um pequeno espaço chamado fenda sináptica. Elas se ligam a receptores em uma célula próxima.
+  - prompt: Qual nervo leva os sinais visuais da retina até o cérebro?
+    choices:
+    - Nervo óptico
+    - Nervo auditivo
+    - Nervo vago
+    - Nervo facial
+    explanation: As células sensíveis à luz na retina transformam a luz em sinais elétricos. O nervo óptico leva esses sinais até o cérebro.
+de:
+  name: Deutsch
+  language: Sprache
+  games: Alle Spiele (Englisch)
+  more: Auch ausprobieren
+  android: Für Android
+  privacy: Datenschutz (Englisch)
+  pattern: Muster merken
+  eyebrow: Gedächtnisspiel für zwischendurch
+  intro: Schau zu, wie die Felder nacheinander aufleuchten. Sobald du dran bist, tippe sie in derselben Reihenfolge an. Lass dir dabei Zeit.
+  keys: Mit der Tastatur spielst du über die Tasten 1 bis 9 oder mit Tab und Enter.
+  reset: Neu starten
+  start: Spiel starten
+  tiles: Nummerierte Felder
+  tile: Feld
+  nojs: Aktiviere JavaScript zum Spielen oder probiere das Beispiel auf Papier aus.
+  how: So merkst du dir die Reihenfolge
+  example: Stell dir einen Weg von Feld zu Feld vor. Leuchten zuerst die Ecke oben links, dann die Mitte und zuletzt die Ecke unten rechts auf, lautet die Lösung 1 → 5 → 9. Mit 9 → 5 → 1 gehst du dieselbe Diagonale in die falsche Richtung.
+  steps: Du beginnst mit drei Feldern. Pro Runde kommt ein Feld dazu, bis du bei sieben bist. Bei einem Fehler kannst du dir die Folge noch einmal ansehen. Du brauchst kein Konto.
+  app: 'Pattern Lock: Brain Games ist ein eigenständiges Android-Spiel mit Muster- und Zahlenrätseln. Es funktioniert auch offline und enthält Werbung.'
+  store: Pattern Lock bei Google Play
+  messages:
+    round: Runde {n} von {total}
+    ready: Schau zu und wiederhole das Muster.
+    watch: Aufgepasst · {n} Felder
+    watching: Schau zu …
+    recall: Du bist dran · {n} Felder
+    again: Noch mal ansehen
+    lit: Achte auf Feld {n}
+    error: Bei Schritt {n} hast du Feld {pick} statt Feld {target} gewählt. Versuch es noch einmal.
+    retry: Runde wiederholen
+    turn: Du bist dran
+    complete: Alle fünf Runden geschafft!
+    matched: Muster richtig wiederholt!
+    replay: Noch mal spielen
+    next: Nächste Runde
+  quiz: Quiz rund ums Gehirn
+  instructions: Wähle bei jeder Frage eine von vier Antworten. Gleich danach siehst du die Erklärung mit Quelle. Es gibt kein Zeitlimit.
+  question: Frage
+  of: von
+  reveal: Antwort anzeigen
+  quizStore: Brain Trivia bei Google Play
+  quizApp: Bei Brain Trivia für Android geht es um den Aufbau des Gehirns, Nervenzellen und kognitive Fähigkeiten. Du kannst zwischen drei Schwierigkeitsstufen wählen. Die App ist werbefrei.
+  disclaimer: Dieses Wissensquiz dient der Unterhaltung und ersetzt keine medizinische Beratung.
+  feedback:
+    next: Nächste Frage
+    results: Ergebnis anzeigen
+    total: Richtige Antworten
+    right: Richtig!
+    wrong: Leider falsch.
+  questions:
+  - prompt: Welcher Teil des Gehirns hilft dir, das Gleichgewicht zu halten und Bewegungen zu koordinieren?
+    choices:
+    - Amygdala
+    - Kleinhirn
+    - Hypothalamus
+    - Hirnbalken
+    explanation: Das Kleinhirn nutzt Sinneseindrücke, um Bewegungen fein abzustimmen und dir zu helfen, das Gleichgewicht zu halten.
+  - prompt: Was ist ein Neurotransmitter?
+    choices:
+    - Ein Hirnlappen
+    - Eine schützende Membran
+    - Ein Sinnesrezeptor
+    - Ein chemischer Botenstoff
+    explanation: Eine Nervenzelle gibt diese Stoffe in einen winzigen Zwischenraum ab, den synaptischen Spalt. Sie binden an Rezeptoren einer benachbarten Zelle.
+  - prompt: Welcher Nerv leitet die Signale der Netzhaut ans Gehirn weiter?
+    choices:
+    - Sehnerv
+    - Hörnerv
+    - Vagusnerv
+    - Gesichtsnerv
+    explanation: Lichtempfindliche Zellen der Netzhaut wandeln Licht in elektrische Signale um. Der Sehnerv leitet diese Signale ans Gehirn weiter.
