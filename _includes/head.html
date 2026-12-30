@@ -30,12 +30,14 @@
   <meta property="article:modified_time" content="{{ page.last_modified_at | default: page.date | date_to_xmlschema }}">
   {% endif %}
 
+  {% if page.pilot %}{% include play-languages.html head=true %}
+  <link rel="stylesheet" href="{{ '/play/languages.css' | relative_url }}">{% endif %}
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS" href="{{ '/feed.xml' | relative_url }}">
   <link rel="icon" type="image/png" href="{{ '/img/profile.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">{% if page.policy_analytics_choice %}
   <link rel="stylesheet" href="{{ '/privacy/app-policy.css' | relative_url }}">{% endif %}
 
-  {% if page.url == '/play/pattern-memory/' %}<link rel="stylesheet" href="{{ '/play/pattern-memory/game.css' | relative_url }}">{% endif %}
+  {% if page.pilot == 'pattern' %}<link rel="stylesheet" href="{{ '/play/pattern-memory/game.css' | relative_url }}">{% endif %}
   {% if page.layout == 'premium' %}<link rel="stylesheet" href="{{ '/premium.css' | relative_url }}">{% endif %}{% include structured_data.html %}
 </head>
