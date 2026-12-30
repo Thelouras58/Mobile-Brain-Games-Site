@@ -31,7 +31,14 @@ def check_policy(root: Path, slug: str) -> None:
     policy.feed(html)
     tags = policy.tags
     assert sum(tag == "h1" for tag, _ in tags) == 1
+    occurrences = 1 if slug == "quick-maths" else 2
+    for phrase in ("2 months", "14 months", "Google signals is off", "aggregate modelling"):
+        assert html.count(phrase) == occurrences, (slug, phrase)
+    assert "a fresh choice" in html
+    if slug != "quick-maths":
+        assert "app-instance identifier" in html and "userdeletion/v3" in html
     if slug == "quick-maths":
+        assert "2 μηνών" in html and "14 μηνών" in html and "ανανεώνει" in html
         assert {a.get("lang") for tag, a in tags if tag == "section"} >= {"en", "el"}
         assert {a.get("id") for tag, a in tags if tag == "h2"} >= {"english", "ellinika"}
         assert "mobile.brain.games.quickmaths" in html
@@ -40,6 +47,7 @@ def check_policy(root: Path, slug: str) -> None:
         assert "not transferred in Android backups" in html and "restoring a backup to a new installation" in html
         assert "not Analytics SDK files, identifiers or queues" in html
     elif slug == "quick-tap":
+        assert "Do not consent" in html and "List of partners" in html and "1.3.1" in html
         assert "aged 13 and older" in html and "off by default" in html and "Earlier app versions" in html
     assert {a.get("href") for tag, a in tags if tag == "link" and a.get("rel") == "canonical"} == {
         f"https://mobilebraingames.com/privacy/{slug}/"

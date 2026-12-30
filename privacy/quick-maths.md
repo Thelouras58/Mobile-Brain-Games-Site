@@ -102,7 +102,19 @@ them. If you choose to post an app review, Google Play manages that
 interaction; please do not include personal details about children.
 
 If an adult opens this privacy-policy page, their browser connects
-to the website independently of the game. For this policy page, optional Google Analytics is off unless an adult chooses Allow for this visit. Google may process session cookie identifiers, page views, interactions, browser and device details and approximate region to help us measure website use. Advertising consent is denied. Use Decline / withdraw above to stop future measurement on this page. Withdrawal cannot undo earlier processing. Your choice does not affect the app or other pages. See [Google’s privacy policy](https://policies.google.com/privacy). The page is hosted on
+to the website independently of the game.
+
+For this policy page, optional Google Analytics is off unless an adult chooses **Adult · Allow** for this visit. Google may process session cookie identifiers, page views, interactions, browser and device details and approximate region to help us measure website use. Advertising consent is denied. Use Decline / withdraw above to stop future measurement on this page. Withdrawal cannot undo earlier processing. Your choice does not affect the app or other pages. See [Google’s privacy policy](https://policies.google.com/privacy).
+
+This page uses a separate website Analytics property. With consent, it can record scrolling and clicks on outgoing links. The session cookies used here are limited to this policy path. Declining or withdrawing clears them where the browser permits. Reloading the page requires a fresh choice before measurement starts.
+
+We set Google Analytics to retain event data for **2 months** and user data for **14 months**. Each new event associated with the same user identifier restarts its 14-month period. These [retention settings](https://support.google.com/analytics/answer/7667196) do not limit standard aggregate reports.
+
+Google signals is off. The Analytics property has no Google Ads or AdMob link. Google can use device information and approximate geographic data. We allow Google to combine data from different apps and websites for [aggregate modelling and business insights](https://support.google.com/analytics/answer/1011397).
+
+For a website data request, email [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com) with the page and approximate date. An email address does not identify a browser in Analytics. Where we can match a browser identifier, we can request deletion through Google Analytics. We will explain any limits on matching or deletion.
+
+The page is hosted on
 GitHub Pages, which records and stores visitor IP addresses for
 security purposes. Ordinary hosting requests are separate from
 the app’s offline gameplay. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
@@ -243,7 +255,19 @@ Console, όπως αριθμούς λήψεων, εγκαταστάσεων κα
 
 Αν ένας ενήλικας ανοίξει αυτή τη σελίδα πολιτικής απορρήτου, το
 πρόγραμμα περιήγησης συνδέεται με τον ιστότοπο ανεξάρτητα από το
-παιχνίδι. Στη συγκεκριμένη σελίδα το Google Analytics είναι ανενεργό εκτός αν ένας ενήλικας επιλέξει αποδοχή για τη συγκεκριμένη επίσκεψη. Για τη μέτρηση της χρήσης του ιστοτόπου η Google μπορεί να επεξεργαστεί αναγνωριστικά cookie συνεδρίας, προβολές, αλληλεπιδράσεις, στοιχεία συσκευής και προγράμματος περιήγησης και κατά προσέγγιση περιοχή. Η συγκατάθεση για διαφημίσεις παραμένει απενεργοποιημένη. Η επιλογή «Άρνηση / ανάκληση» σταματά τη μέτρηση στη σελίδα αυτή. Δεν αναιρεί την προηγούμενη επεξεργασία και δεν επηρεάζει το παιχνίδι ή άλλες σελίδες. Φιλοξενείται στο GitHub Pages, που καταγράφει και διατηρεί
+παιχνίδι.
+
+Στη συγκεκριμένη σελίδα το Google Analytics είναι ανενεργό εκτός αν ένας ενήλικας επιλέξει αποδοχή για τη συγκεκριμένη επίσκεψη. Για τη μέτρηση της χρήσης του ιστοτόπου η Google μπορεί να επεξεργαστεί αναγνωριστικά cookie συνεδρίας, προβολές, αλληλεπιδράσεις, στοιχεία συσκευής και προγράμματος περιήγησης και κατά προσέγγιση περιοχή. Η συγκατάθεση για διαφημίσεις παραμένει απενεργοποιημένη. Η επιλογή «Άρνηση / ανάκληση» σταματά τη μέτρηση στη σελίδα αυτή. Δεν αναιρεί την προηγούμενη επεξεργασία και δεν επηρεάζει το παιχνίδι ή άλλες σελίδες.
+
+Η σελίδα χρησιμοποιεί ξεχωριστή ιδιοκτησία Analytics για τον ιστότοπο. Με συγκατάθεση μπορεί να καταγράφει κύλιση και κλικ σε εξωτερικούς συνδέσμους. Τα cookie συνεδρίας περιορίζονται στη διαδρομή αυτής της πολιτικής. Η άρνηση ή η ανάκληση τα διαγράφει εφόσον το επιτρέπει το πρόγραμμα περιήγησης. Μετά την επαναφόρτωση απαιτείται νέα αποδοχή για να αρχίσει η μέτρηση.
+
+Έχουμε ορίσει [διατήρηση](https://support.google.com/analytics/answer/7667196?hl=el) **2 μηνών** για τα δεδομένα συμβάντων και **14 μηνών** για τα δεδομένα χρήστη. Κάθε νέο συμβάν με το ίδιο αναγνωριστικό χρήστη ανανεώνει την περίοδο των 14 μηνών. Τα όρια αυτά δεν ισχύουν για τις τυπικές συγκεντρωτικές αναφορές.
+
+Τα Google signals είναι ανενεργά και η ιδιοκτησία δεν συνδέεται με Google Ads ή AdMob. Η Google μπορεί να χρησιμοποιεί στοιχεία συσκευής και κατά προσέγγιση γεωγραφική περιοχή. Επιτρέπουμε στη Google να συνδυάζει δεδομένα από διαφορετικές εφαρμογές και ιστοτόπους για [συγκεντρωτικά μοντέλα και αναλύσεις](https://support.google.com/analytics/answer/1011397?hl=el).
+
+Για αίτημα σχετικά με δεδομένα του ιστοτόπου, γράψτε στο [hello@mobilebraingames.com](mailto:hello@mobilebraingames.com) αναφέροντας τη σελίδα και την κατά προσέγγιση ημερομηνία. Το email δεν ταυτοποιεί το πρόγραμμα περιήγησης στο Analytics. Αν μπορέσουμε να αντιστοιχίσουμε το αναγνωριστικό του, μπορούμε να ζητήσουμε διαγραφή μέσω του Google Analytics. Θα εξηγήσουμε τυχόν περιορισμούς.
+
+Η σελίδα φιλοξενείται στο GitHub Pages, που καταγράφει και διατηρεί
 τη διεύθυνση IP των επισκεπτών για λόγους ασφαλείας. Οι αιτήσεις
 προς την υπηρεσία φιλοξενίας είναι ξεχωριστές από το παιχνίδι που
 λειτουργεί χωρίς σύνδεση. Δείτε την
