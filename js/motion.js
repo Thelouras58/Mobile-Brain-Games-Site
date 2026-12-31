@@ -9,7 +9,7 @@
 
   function finishCount() {
     if (countFrame !== undefined) window.cancelAnimationFrame(countFrame);
-    if (downloadCount) downloadCount.textContent = '80K+';
+    if (downloadCount) downloadCount.textContent = '90K+';
   }
 
   function startCount() {
@@ -30,7 +30,7 @@
       }
       if (countStart === undefined) countStart = timestamp;
       var progress = Math.min((timestamp - countStart) / 1200, 1);
-      downloadCount.textContent = Math.round(80 * progress) + 'K+';
+      downloadCount.textContent = Math.round(90 * progress) + 'K+';
       if (progress < 1) {
         countFrame = window.requestAnimationFrame(countDownloads);
       } else {
