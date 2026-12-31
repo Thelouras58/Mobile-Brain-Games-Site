@@ -19,6 +19,8 @@ DEFAULT_PATHS = [
     "/games/simple-memory-game/",
     "/memory-match/",
     "/flame/",
+    "/games/moonpost/",
+    "/moonpost/",
     "/blog/",
     "/sitemap.xml",
     "/robots.txt",

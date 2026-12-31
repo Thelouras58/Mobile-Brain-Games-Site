@@ -45,3 +45,10 @@ feed:
       path: /feed.xml
     posts:
       path: /feed/games.xml
+
+# The internal analytics frame is excluded from the sitemap.
+defaults:
+  - scope:
+      path: "moonpost/statistics.html"
+    values:
+      sitemap: false

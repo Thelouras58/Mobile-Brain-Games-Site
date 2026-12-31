@@ -26,6 +26,7 @@
 ## Browser play
 
 - [Memory Match](https://mobilebraingames.com/memory-match/): Browser version of the matching game.
+- [Moonpost: Lantern Wake](https://mobilebraingames.com/games/moonpost/): A free path puzzle in English and Greek. [Play Moonpost](https://mobilebraingames.com/moonpost/).
 - [Flame](https://mobilebraingames.com/flame/): Separate desktop keyboard-and-mouse challenge linked from Processing Speed Training.
 
 ## iOS game
