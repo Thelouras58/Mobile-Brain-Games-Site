@@ -259,8 +259,24 @@ def validate_site(root: Path) -> list[str]:
                 errors.append(f"{label}: invalid data-store value on {control.get('href')!r}")
             if control.get("data-store-placement", "") not in ALLOWED_STORE_PLACEMENTS:
                 errors.append(f"{label}: invalid data-store-placement on {control.get('href')!r}")
-        if label.startswith("games/") and label != "games/index.html" and not store_links:
+        if label == "games/moonpost/index.html":
+            if store_links or page.store_controls:
+                errors.append(f"{label}: web-only product must not include a store destination")
+            if "/moonpost/" not in page.links or not (root / "moonpost/index.html").is_file():
+                errors.append(f"{label}: missing Moonpost play destination")
+        elif label.startswith("games/") and label != "games/index.html" and not store_links:
             errors.append(f"{label}: product page has no recognized app-store destination")
+
+    if (root / "moonpost/index.html").is_file():
+        for source in ("index.html", "games/index.html", "games/moonpost/index.html"):
+            if not (root / source).is_file() or "/games/moonpost/" not in (root / source).read_text():
+                errors.append(f"{source}: missing Moonpost product link or canonical")
+        game = (root / "moonpost/index.html").read_text()
+        if "G-JT3YJPBX97" in game or re.search(r"<script[^>]+src=['\"][^'\"]*(?:googletagmanager|google-analytics)", game, re.I):
+            errors.append("moonpost/index.html: unexpected website tag or unconditional analytics")
+        for asset in ["main.dart.js", "measurement.js", "moonpost.js", "lantern-bay.mp3", "flutter_bootstrap.js"]:
+            if not (root / "moonpost" / asset).is_file():
+                errors.append(f"moonpost: missing {asset}")
 
     excluded = {
         page.url.rstrip("/") + "/"

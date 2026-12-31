@@ -1,0 +1,35 @@
+{
+    "name": "Moonpost: Lantern Wake",
+    "short_name": "Moonpost",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#09192E",
+    "theme_color": "#09192E",
+    "description": "Light a path. Deliver the letter.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

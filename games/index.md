@@ -11,6 +11,7 @@ Choose a game by the kind of challenge you enjoy. Open any game to see how it pl
 
 - [Play Pattern Memory online]({{ '/play/pattern-memory/' | relative_url }}) — Watch a sequence on a 3×3 grid and tap it back in order.
 - [Play Memory Match online]({{ '/memory-match/' | relative_url }}) — Find matching picture pairs on a phone, tablet, or computer without installing an app.
+- [Moonpost: Lantern Wake](/games/moonpost/) — Build a moonlit path and deliver the mail in 12 untimed puzzles.
 - [Play Flame on desktop]({{ '/flame/' | relative_url }}) — A separate keyboard-and-mouse flight challenge connected to Brain Game - Reaction & Speed. Desktop or laptop play only.
 
 {% for group in site.data.game_groups %}
