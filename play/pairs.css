@@ -1,0 +1,41 @@
+html:has(.pairs){scroll-behavior:auto}
+.pairs main{max-width:60rem}
+.pair-intro,.pair-product{display:grid;align-items:center;gap:1.4rem;margin-bottom:2rem}
+.pair-intro p,.pair-product p{margin:.5rem 0}
+.pair-product img{border-radius:24px}
+.pair-product a{margin-top:1rem}
+.pairs main h2{margin-top:1.75rem;font-size:1.45rem}
+.pair-apps{margin-top:2rem;border-top:1px solid var(--line)}
+#pairs{--surface:#edf1fd;--card:#d5defa;--ink:#172c66;--paper:white;background:var(--surface);color:var(--ink);padding:12px;border-radius:22px;box-shadow:0 6px 24px #17315216;width:min(100%,26rem);margin:auto}
+#pairs.night{--ink:#eef3ff;--surface:#192644;--card:#344576;--paper:#293a60;color-scheme:dark}
+#pairs button,#pairs select,#pairs input{font:inherit;min-height:44px;cursor:pointer}
+#pairs button{border:0;border-radius:12px;font-weight:700;padding:6px;color:var(--ink);background:var(--paper);touch-action:manipulation}
+#pairs :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#pairs button:disabled{cursor:default;opacity:.66}
+#pairs #start{background:#ffc72c;color:#15295d;flex:1.5}
+.pair-stats,.pair-actions{display:flex;gap:6px;text-align:center;font-size:.9rem}
+.pair-actions{margin-top:8px}
+.pair-actions button,.pair-stats span{flex:1;min-width:0}
+.pair-stats span{background:var(--paper);border-radius:12px;padding:4px}
+.pair-stats b{display:block;font-size:1rem}
+#pairs #notice{display:grid;place-items:center;min-height:2.6em;line-height:1.3;text-align:center;font-weight:700;margin:.35rem 0}
+#cards{margin-top:8px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+#cards button{height:clamp(46px,9svh,79px);padding:0;background:var(--card);font-size:clamp(1.4rem,6vw,2rem);border:1px solid #6376ad;position:relative;line-height:1}
+#cards button[aria-disabled=true]{cursor:default}
+#cards .shown{background:#fff2c6;color:#182849}
+#cards .found{background:#c0f4df;color:#182849;border-color:#137254}
+#cards .found:after{content:'✓';font:bold 13px system-ui;position:absolute;right:2px;top:0;color:#075c42}
+#pairs dialog{width:min(92%,25rem);max-height:90dvh;overflow:auto;border:0;border-radius:18px;background:var(--paper);color:var(--ink);padding:1rem}
+#pairs dialog::backdrop{background:#0c1c45a8}
+#pairs dialog h2{margin-top:0}
+#pairs label:not([hidden]){display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;min-height:44px;font-weight:650}
+#pairs select,#day{display:block;width:100%;min-width:0;font-size:1rem}
+#pairs input[type=checkbox]{width:22px;margin:0}
+#pairs dialog button{background:var(--card);width:100%;margin-top:.75rem}
+#log{padding-left:1.5rem;max-height:32vh;overflow:auto}
+#log li{margin:.5rem 0}
+@media(min-width:780px){.pair-intro{grid-template-columns:1fr 1.1fr}.pair-product{grid-template-columns:auto 1fr}}
+@media(max-width:430px){.pairs main{padding-top:.8rem}.pair-intro{gap:.5rem}.pair-intro .eyebrow{display:none}.pair-actions{font-size:.84rem}.pair-actions button{line-height:1.2}}
+@media(max-height:600px){#cards button{height:46px}.pair-actions{margin-top:5px}#pairs{padding:8px}}
+
+#pairs .pair-actions button{min-height:3.6em;line-height:1.2}
