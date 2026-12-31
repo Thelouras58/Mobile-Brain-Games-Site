@@ -1,5 +1,5 @@
 {% assign current = page.lang | default: 'en' %}
-{% if page.pilot == 'pattern' %}{% assign route = '/play/pattern-memory/' %}{% else %}{% assign route = '/games/brain-trivia/' %}{% endif %}
+{% if page.pilot == 'pattern' %}{% assign route = '/play/pattern-memory/' %}{% elsif page.pilot == 'pairs' %}{% assign route = '/memory-match/' %}{% elsif page.pilot == 'pairs-app' %}{% assign route = '/games/simple-memory-game/' %}{% else %}{% assign route = '/games/brain-trivia/' %}{% endif %}
 {% unless include.head %}<nav class="play-languages" aria-label="{{ site.data.play_languages[current].language }}">{% endunless %}
 {% for pair in site.data.play_languages %}
   {% assign code = pair[0] %}

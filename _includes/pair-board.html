@@ -1,0 +1,37 @@
+{% assign u = t.ui %}
+<section id="pairs" aria-label="{{ t.heading }}" data-labels="{{ u | jsonify | escape }}" hidden>
+  <div class="pair-stats">
+    <span>{{ u.moves }} <b id="moves">0</b></span>
+    <span>{{ u.time }} <b id="clock">45 s</b></span>
+    <span>{{ u.combo }} <b id="combo">0</b></span>
+  </div>
+  <p id="notice" role="status" aria-atomic="true"></p>
+  <div class="pair-actions">
+    <button id="hint" disabled>{{ u.hint }}</button>
+    <button id="start">{{ u.start }}</button>
+    <button id="pause" disabled>{{ u.pause }}</button>
+  </div>
+  <div id="cards"></div>
+  <div class="pair-actions">
+    <button id="settings">{{ u.settings }}</button>
+    <button id="history">{{ u.history }}</button>
+  </div>
+  <small id="warning" hidden>{{ u.unavailable }}</small>
+  <dialog id="options" aria-labelledby="options-title">
+    <h2 id="options-title">{{ u.settings }}</h2>
+    <label>{{ u.level }} <select id="level"></select></label>
+    <label>{{ u.theme }} <select id="theme"></select></label>
+    <p>{{ u.change }}</p>
+    <label><input type="checkbox" id="sound"> {{ u.sound }}</label>
+    <label><input type="checkbox" id="dark"> {{ u.dark }}</label>
+    <label hidden><input type="checkbox" id="vibrate"> {{ u.vibrate }}</label>
+    <form method="dialog"><button>{{ u.close }}</button></form>
+  </dialog>
+  <dialog id="records" aria-labelledby="records-title">
+    <h2 id="records-title">{{ u.history }}</h2>
+    <p id="summary"></p>
+    <label>{{ u.day }} <input id="day" type="date"></label>
+    <ol id="log"></ol>
+    <form method="dialog"><button>{{ u.close }}</button></form>
+  </dialog>
+</section>

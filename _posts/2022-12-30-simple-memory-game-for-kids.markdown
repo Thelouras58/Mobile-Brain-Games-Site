@@ -1,5 +1,6 @@
 ---
 layout: app
+pilot: pairs-app
 title: "Memory Match for Android & iOS | Mobile Brain Games"
 app_name: "Simple Memory Game"
 home_order: 2

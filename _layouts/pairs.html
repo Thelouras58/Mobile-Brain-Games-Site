@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+{% include head.html %}
+{% assign t = site.data.pairs[page.lang] %}
+{% assign nav = site.data.play_languages[page.lang] %}
+{% assign prefix = page.lang | downcase | prepend: '/' %}
+{% assign app = site.posts | where: 'slug', 'simple-memory-game' | first %}
+<body class="localized pairs">
+  <header class="content-width">
+    <a class="site-nav__brand" href="{{ '/' | relative_url }}" lang="en">{{ site.title }}</a>
+    {% include play-languages.html %}
+  </header>
+  <main class="content-width">
+    {% if page.pilot == 'pairs' %}
+      <div class="pair-intro">
+        <div>
+          <p class="eyebrow">{{ t.eyebrow }}</p>
+          <h1>{{ t.heading }}</h1>
+          <p>{{ t.intro }}</p>
+        </div>
+        {% include pair-board.html %}
+      </div>
+      <noscript><p>{{ t.example }}</p></noscript>
+      <h2>{{ t.how }}</h2>
+      <p>{{ t.rules }}</p>
+      <p>{{ t.hintText }}</p>
+      <p>{{ t.saved }}</p>
+      <a href="{{ prefix }}/games/simple-memory-game/">{{ t.details }}</a>
+      <script defer src="{{ '/js/pairs.js' | relative_url }}"></script>
+    {% else %}
+      <div class="pair-product">
+        <img src="/img/portfolio/simplememorygame.png" width="112" height="112" alt="Memory Match">
+        <div>
+          <p class="eyebrow">{{ t.eyebrow }}</p>
+          <h1>{{ t.name }}</h1>
+          <p>{{ t.overview }}</p>
+          <a class="button" href="{{ prefix }}/memory-match/">{{ t.play }}</a>
+        </div>
+      </div>
+      <h2>{{ t.how }}</h2>
+      <p>{{ t.intro }} {{ t.rules }}</p>
+    {% endif %}
+    <section class="pair-apps">
+      <h2>Android / iOS</h2>
+      {% if page.pilot == 'pairs-app' %}<p>{{ t.android }}</p><p>{{ t.ios }}</p>{% endif %}
+      <p>{{ t.availability }}</p>
+      <div class="button-group">
+        <a class="button" href="{{ app.download }}" rel="noreferrer">{{ t.google }}</a>
+        <a class="button button--secondary" href="{{ app.ios_download }}" rel="noreferrer">{{ t.apple }}</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="content-width">
+    <a href="/games/">{{ nav.games }}</a> · <a href="{{ app.privacy_policy_url }}">{{ nav.privacy }}</a>
+  </div></footer>
+</body>
+</html>

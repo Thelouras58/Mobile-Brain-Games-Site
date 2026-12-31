@@ -1,0 +1,210 @@
+el:
+  heading: Βρες τα ζευγάρια
+  eyebrow: Παιχνίδι μνήμης με κάρτες
+  intro: Γύρισε δύο κάρτες με την ίδια εικόνα. Βρες όλα τα ζευγάρια πριν τελειώσει ο χρόνος.
+  play: Παίξε δωρεάν στα ελληνικά
+  how: Πώς παίζεται
+  rules: Ξεκινάς με 12 κάρτες και 45 δευτερόλεπτα. Κάθε φορά που γυρίζεις δύο κάρτες κάνεις μία κίνηση. Τα ζευγάρια μένουν ανοιχτά. Αν οι εικόνες διαφέρουν, θυμήσου πού ήταν πριν κλείσουν οι κάρτες.
+  hintText: Η βοήθεια δείχνει όλες τις εικόνες για λίγο, μία φορά ανά παρτίδα. Τα συνεχόμενα ζευγάρια ανεβάζουν το σκορ. Κέρδισε τρεις φορές στο εύκολο επίπεδο για να ξεκλειδώσεις το μεσαίο.
+  saved: Το ιστορικό και οι ρυθμίσεις αποθηκεύονται σε αυτό το πρόγραμμα περιήγησης και είναι κοινά στις τρεις μεταφράσεις. Η αγγλική έκδοση κρατά ξεχωριστό αρχείο.
+  example: Χρειάζεται JavaScript για να παίξεις. Για παράδειγμα, αν δεις έναν ελέφαντα στην πρώτη και στην πέμπτη κάρτα, γύρισέ τες μαζί στην επόμενη προσπάθεια.
+  name: Memory Match για κινητά
+  overview: Δοκίμασε το παιχνίδι με κάρτες εδώ ή διάλεξε την εφαρμογή για τη συσκευή σου. Οι δύο εφαρμογές παίζονται και χωρίς σύνδεση στο διαδίκτυο.
+  android: Στο Android μπορείς να βρεις ζευγάρια, να θυμηθείς σειρές εικόνων ή να παίξεις με παρέα. Υπάρχουν επίσης καθημερινές προκλήσεις και προσωπικά στατιστικά.
+  ios: Στο iPhone και στο iPad θα βρεις τέσσερα επίπεδα δυσκολίας, θέματα με emoji, ημερολόγιο και ιστορικό παιχνιδιών.
+  availability: Η ελληνική μετάφραση αφορά το παιχνίδι στον ιστό. Οι διαθέσιμες γλώσσες και λειτουργίες των εφαρμογών μπορεί να διαφέρουν.
+  google: Για Android στο Google Play
+  apple: Για iOS στο App Store
+  details: Δες τις εφαρμογές
+  ui:
+    moves: Κινήσεις
+    time: Χρόνος
+    combo: Σερί
+    start: Έναρξη
+    restart: Νέα παρτίδα
+    hint: Βοήθεια
+    used: Βοήθεια ✓
+    settings: Ρυθμίσεις
+    history: Ιστορικό
+    close: Κλείσιμο
+    level: Επίπεδο
+    theme: Θέμα
+    sound: Ήχος
+    vibrate: Δόνηση
+    dark: Σκούρο φόντο
+    best: Ρεκόρ
+    wins: Νίκες
+    card: Κάρτα
+    hidden: Κλειστή
+    pair: Ζευγάρι
+    second: Γύρισε άλλη μία κάρτα.
+    miss: Δεν ταιριάζουν. Δοκίμασε ξανά.
+    match: Βρήκες ζευγάρι!
+    look: Δες πού είναι οι εικόνες.
+    choose: Διάλεξε μια κάρτα.
+    won: Βρήκες όλα τα ζευγάρια!
+    lost: Ο χρόνος τελείωσε.
+    score: Σκορ
+    replay: Παίξε ξανά
+    empty: Δεν έχεις ολοκληρώσει παρτίδα ακόμα.
+    resume: Συνέχεια
+    pause: Παύση
+    unavailable: Η πρόοδος δεν αποθηκεύεται.
+    change: Η αλλαγή επιπέδου ή θέματος ξεκινά νέα παρτίδα.
+    day: Επιλογή ημέρας
+    levels:
+    - Εύκολο
+    - Μεσαίο
+    - Δύσκολο
+    - Ακραίο
+    themes:
+    - Ζώα
+    - Φαγητά
+    - Σημαίες
+    - Ταξίδια
+    - Εργαλεία
+    - Αθλήματα
+    - Διάστημα
+    - Φύση
+    - Καιρός
+    - Γιορτές
+pt-BR:
+  heading: Encontre os pares
+  eyebrow: Jogo da memória online
+  intro: Vire duas cartas por vez. Encontre todos os pares de figuras iguais antes que o tempo acabe.
+  play: Jogar grátis em português
+  how: Como jogar
+  rules: Você começa com 12 cartas e 45 segundos. Virar duas cartas conta como uma jogada. Os pares ficam à mostra. Se as figuras forem diferentes, memorize a posição de cada uma antes que as cartas virem de novo.
+  hintText: Use a dica uma vez por partida para ver todas as figuras por um instante. Acertar vários pares seguidos rende mais pontos. Vença três partidas no nível fácil para liberar o médio.
+  saved: Este navegador guarda o histórico e as preferências das três versões traduzidas em conjunto. A versão em inglês tem um histórico separado.
+  example: Para jogar, ative o JavaScript. Por exemplo, se você viu um elefante na primeira carta e outro na quinta, vire essas duas na próxima jogada.
+  name: Memory Match para celular
+  overview: Experimente o jogo de pares aqui ou escolha o aplicativo para o seu dispositivo. As duas versões para celular também funcionam offline.
+  android: No Android, você pode encontrar pares, memorizar sequências ou jogar em dupla. Há também desafios diários e estatísticas pessoais.
+  ios: No iPhone e no iPad, combine pares em quatro níveis de dificuldade, escolha temas com emojis e consulte o calendário e o histórico de partidas.
+  availability: A tradução para o português do Brasil é da versão para navegador. Os idiomas e os recursos dos aplicativos podem variar.
+  google: Ver para Android no Google Play
+  apple: Ver para iOS na App Store
+  details: Conhecer os aplicativos
+  ui:
+    moves: Jogadas
+    time: Tempo
+    combo: Sequência
+    start: Começar
+    restart: Nova partida
+    hint: Dica
+    used: Dica usada
+    settings: Ajustes
+    history: Histórico
+    close: Fechar
+    level: Dificuldade
+    theme: Tema
+    sound: Som
+    vibrate: Vibração
+    dark: Modo escuro
+    best: Recorde
+    wins: Vitórias
+    card: Carta
+    hidden: Virada para baixo
+    pair: Par encontrado
+    second: Vire outra carta.
+    miss: Não formou um par. Tente de novo.
+    match: Você achou um par!
+    look: Memorize as figuras.
+    choose: Escolha uma carta.
+    won: Você encontrou todos os pares!
+    lost: O tempo acabou.
+    score: Pontos
+    replay: Jogar de novo
+    empty: Você ainda não terminou uma partida.
+    resume: Continuar
+    pause: Pausar
+    unavailable: Não foi possível salvar o progresso.
+    change: Mudar a dificuldade ou o tema inicia uma nova partida.
+    day: Escolha uma data
+    levels:
+    - Fácil
+    - Médio
+    - Difícil
+    - Extremo
+    themes:
+    - Animais
+    - Comidas
+    - Bandeiras
+    - Viagens
+    - Ferramentas
+    - Esportes
+    - Espaço
+    - Natureza
+    - Clima
+    - Festas
+de:
+  heading: Paare finden
+  eyebrow: Gedächtnisspiel mit Karten
+  intro: Decke jeweils zwei Karten auf. Finde alle gleichen Bildpaare, bevor die Zeit abläuft.
+  play: Kostenlos auf Deutsch spielen
+  how: So geht’s
+  rules: Du startest mit 12 Karten und 45 Sekunden. Zwei aufgedeckte Karten zählen als ein Zug. Paare bleiben offen. Sind die Bilder verschieden, merk dir ihre Position, bevor sich die Karten wieder umdrehen.
+  hintText: Der Tipp zeigt dir einmal pro Partie kurz alle Bilder. Für mehrere Paare in Folge bekommst du mehr Punkte. Gewinne dreimal auf der Stufe „Leicht“, um „Mittel“ freizuschalten.
+  saved: Die drei Übersetzungen teilen sich auf diesem Gerät den Spielverlauf und die Einstellungen im Browser. Die englische Version speichert ihren Verlauf getrennt.
+  example: 'Aktiviere JavaScript zum Spielen. Ein Beispiel zum Merken: Zeigen die erste und die fünfte Karte einen Elefanten, decke im nächsten Zug genau diese beiden Karten auf.'
+  name: Memory Match fürs Smartphone
+  overview: Probiere das Kartenspiel hier aus oder wähle die App für dein Gerät. Beide Apps funktionieren auch offline.
+  android: Auf Android kannst du Paare suchen, dir Reihenfolgen merken oder zu zweit spielen. Dazu kommen tägliche Aufgaben und persönliche Statistiken.
+  ios: Auf dem iPhone und dem iPad findest du Kartenpaare in vier Schwierigkeitsstufen. Außerdem gibt es Emoji-Themen, einen Kalender und einen Spielverlauf.
+  availability: Die deutsche Übersetzung gilt für das Spiel im Browser. Sprachen und Funktionen der Apps können abweichen.
+  google: Für Android bei Google Play
+  apple: Für iOS im App Store
+  details: Mehr zu den Apps
+  ui:
+    moves: Züge
+    time: Zeit
+    combo: In Folge
+    start: Starten
+    restart: Neues Spiel
+    hint: Tipp
+    used: Tipp genutzt
+    settings: Optionen
+    history: Verlauf
+    close: Schließen
+    level: Spielstufe
+    theme: Thema
+    sound: Ton
+    vibrate: Vibration
+    dark: Dunkler Modus
+    best: Bestwert
+    wins: Siege
+    card: Karte
+    hidden: Verdeckt
+    pair: Paar gefunden
+    second: Decke eine zweite Karte auf.
+    miss: Kein Paar. Versuch es noch einmal.
+    match: Ein Paar gefunden!
+    look: Merk dir die Bilder.
+    choose: Wähle eine Karte.
+    won: Alle Paare gefunden!
+    lost: Die Zeit ist um.
+    score: Punkte
+    replay: Noch mal spielen
+    empty: Noch keine Partie beendet.
+    resume: Weiter
+    pause: Pause
+    unavailable: Speichern ist nicht möglich.
+    change: Eine andere Stufe oder ein anderes Thema startet eine neue Partie.
+    day: Tag auswählen
+    levels:
+    - Leicht
+    - Mittel
+    - Schwer
+    - Extrem
+    themes:
+    - Tiere
+    - Essen
+    - Flaggen
+    - Reisen
+    - Werkzeuge
+    - Sport
+    - Weltraum
+    - Natur
+    - Wetter
+    - Feste
