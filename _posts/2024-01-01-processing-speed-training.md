@@ -2,7 +2,7 @@
 layout: app
 title: "Endless Flight: Arcade Game"
 app_name: "Endless Flight: Arcade Game"
-home_order: 3
+home_order: 2.6
 permalink: /games/processing-speed-training/
 slug: processing-speed-training
 privacy_policy_url: /privacy/processing-speed-training/

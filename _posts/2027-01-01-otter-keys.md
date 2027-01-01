@@ -8,10 +8,10 @@ description: "Play a free online piano game for beginners. Find C, D and E, matc
 keywords: "online piano game for beginners, learn piano notes game, piano rhythm game, beginner ear training"
 permalink: /games/otter-keys/
 slug: otter-keys
-home_order: 2.6
+home_order: 3
 directory_group: calm-and-reflection
 img: otter-keys.png
-alt: "Pip the otter"
+alt: "Pip the otter above a piano keyboard"
 social_image: /img/otter-keys/tune.webp
 card_description: "Find your first piano notes and learn to keep a beat with Pip the otter."
 platforms:
