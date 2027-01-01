@@ -259,11 +259,16 @@ def validate_site(root: Path) -> list[str]:
                 errors.append(f"{label}: invalid data-store value on {control.get('href')!r}")
             if control.get("data-store-placement", "") not in ALLOWED_STORE_PLACEMENTS:
                 errors.append(f"{label}: invalid data-store-placement on {control.get('href')!r}")
-        if label == "games/moonpost/index.html":
+        web_only_games = {
+            "games/moonpost/index.html": ("Moonpost", "/moonpost/"),
+            "games/otter-keys/index.html": ("Otter Keys", "/play/otter-keys/"),
+        }
+        if label in web_only_games:
+            name, destination = web_only_games[label]
             if store_links or page.store_controls:
                 errors.append(f"{label}: web-only product must not include a store destination")
-            if "/moonpost/" not in page.links or not (root / "moonpost/index.html").is_file():
-                errors.append(f"{label}: missing Moonpost play destination")
+            if destination not in page.links or not (root / destination.strip("/") / "index.html").is_file():
+                errors.append(f"{label}: missing {name} play destination {destination}")
         elif label.startswith("games/") and label != "games/index.html" and not store_links:
             errors.append(f"{label}: product page has no recognized app-store destination")
 
@@ -277,6 +282,18 @@ def validate_site(root: Path) -> list[str]:
         for asset in ["main.dart.js", "measurement.js", "moonpost.js", "lantern-bay.mp3", "flutter_bootstrap.js"]:
             if not (root / "moonpost" / asset).is_file():
                 errors.append(f"moonpost: missing {asset}")
+
+    if (root / "games/otter-keys/index.html").is_file():
+        for source in ("index.html", "games/index.html"):
+            if "/games/otter-keys/" not in (root / source).read_text(encoding="utf-8"):
+                errors.append(f"{source}: missing Otter Keys product link")
+        game = root / "play/otter-keys"
+        for name in ("main.dart.js", "tone.js", "flutter_bootstrap.js", "canvaskit/chromium/canvaskit.wasm"):
+            if not (game / name).is_file():
+                errors.append(f"Otter Keys: missing {name}")
+        for path in (game / "index.html", root / "games/otter-keys/index.html"):
+            if path.is_file() and re.search(r"googletagmanager|google-analytics", path.read_text()):
+                errors.append(f"{path.relative_to(root)}: unexpected analytics integration")
 
     excluded = {
         page.url.rstrip("/") + "/"

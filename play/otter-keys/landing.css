@@ -1,0 +1,18 @@
+@media (max-width: 640px) {
+  .otter-keys-landing .app-page__article {
+    padding-top: 1.25rem;
+  }
+
+  .otter-keys-landing .app-page__intro {
+    gap: 1rem;
+  }
+
+  .otter-keys-landing .app-page__icon {
+    display: none;
+  }
+
+  .otter-keys-landing .app-page__intro h1 {
+    font-size: clamp(1.8rem, 7.7vw, 2.35rem);
+    line-height: 1.12;
+  }
+}
