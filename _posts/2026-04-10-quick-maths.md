@@ -1,62 +1,82 @@
 ---
 layout: app
-title: "Quick Maths: Maths Game for Kids on Android"
-app_name: "Quick Maths"
+title: "Mimi’s Garden: Quick Maths for Kids on Android"
+app_name: "Mimi’s Garden"
+h1: "Mimi’s Garden: Quick Maths"
 home_order: 5
 permalink: /games/quick-maths/
 slug: quick-maths
 privacy_policy_url: /privacy/quick-maths/
 directory_group: words-and-maths
 offer_price: 0
-last_modified_at: 2026-11-06
-store_name: "Quick Maths: Kids Brain Game"
+last_modified_at: 2026-12-30
+store_name: "Mimi's Garden: Quick Maths"
 store_ads: "No"
 platforms:
   - id: android
-    name: "Quick Maths: Kids Brain Game"
+    name: "Mimi's Garden: Quick Maths"
     url: https://play.google.com/store/apps/details?id=mobile.brain.games.quickmaths
     ads: "No"
-    verified_on: 2026-11-06
+    offline: true
     source: https://play.google.com/store/apps/details?id=mobile.brain.games.quickmaths
-    verification_method: public_listing
-screenshot: /img/screenshots/quick-maths.png
-screenshot_width: 266
-screenshot_height: 592
-screenshot_alt: Quick Maths arithmetic question with multiple-choice answers and a timer
+    verification_method: release_candidate
+feature_graphic: /img/screenshots/mimi-feature.png
+feature_graphic_width: 1024
+feature_graphic_height: 500
+feature_graphic_alt: "Play with numbers. Count, add and compare with Mimi."
+screenshot: /img/screenshots/mimi-count.webp
+screenshot_width: 1080
+screenshot_height: 1920
+screenshot_alt: "Two marked carrots with a choice of three or two, shown as numerals and dots."
 related_game_slugs:
   - simple-memory-game
   - pattern-lock-brain-games
 related_article_urls:
-  - /blog/quick-maths-games-for-kids/
   - /parents/
-img: math.webp
-alt: "Quick Maths game app icon"
-social_image: /img/portfolio/math.webp
-game_type: Maths game
-audience: Players who can answer arithmetic questions under a short timer
+img: mimi-garden.webp
+alt: "Mimi the rabbit smiling beside a carrot"
+social_image: /img/screenshots/mimi-feature.png
+game_type: Early maths game
+audience: Young children with an adult nearby to help
 cognitive_skills:
-  - Mental arithmetic
-  - Number sense
-  - Working memory
-card_description: "Timed arithmetic questions with three difficulty levels."
-summary: "A timed Android arithmetic game with ten questions per round and three difficulty levels."
+  - Counting objects
+  - Adding and subtracting one
+  - Comparing quantities
+card_description: "Count carrots, add or take one away and compare baskets without a timer."
+summary: "How many carrots are there? What if you give one to Mimi? Explore small numbers in three short games, at your child’s own pace."
 download: https://play.google.com/store/apps/details?id=mobile.brain.games.quickmaths
-description: "Quick Maths is an Android arithmetic game with ten timed questions per round, multiple-choice answers, and three difficulty levels."
-cta_copy: "Open Google Play to install Quick Maths."
+description: "Play three offline maths games for kids on Android. Count carrots, add or subtract one and compare groups with Mimi in English or Greek, without a timer."
+keywords: "Mimi's Garden, Quick Maths, offline maths games for kids, counting, early addition, Ο κήπος της Μίμι"
+cta_copy: "Already have Quick Maths? Update the same Android app to play in Mimi’s Garden."
+cta_label: "View on Google Play"
 ---
 
-## What happens in a Quick Maths round?
+[Ελληνικά](#ellinika)
 
-A round presents ten arithmetic questions. Each question gives you ten seconds to choose the missing number or correct answer. The faster you respond, the more speed points you may earn.
+## Three ways to play
 
-## Which difficulty should a player choose?
+* **Count with Mimi.** Tap each carrot once. A mark shows which ones you have counted. Choose the total using numbers and dots.
+* **Add and Take Away.** Put one carrot in the garden or give one to Mimi. Find the new total, then look at the matching number sentence together.
+* **More or Fewer?** Pick a basket. If you need another try, the carrots line up in pairs. Ask your child which basket has carrots left over.
 
-Choose from Easy, Medium, and Hard settings. Easy includes addition, subtraction, and multiplication tables. Medium adds carrying, borrowing, and division; Hard includes larger mental-arithmetic problems. Start with the level that matches the player's existing skills. The timer stays part of the format, so a child who wants untimed counting may prefer a different activity.
+## What changed in Quick Maths?
 
-## Can families play together?
+The garden replaces the timed quiz. Play a short round, repeat an instruction or stop for a break. An adult can see completed activities on this device. There are no ads, purchases or accounts. The game works offline with English and Greek text and English voice prompts.
 
-A parent can read a question aloud and discuss the solution after the round. It may help to pause between rounds rather than trying to explain a calculation while the ten-second timer is running. This is a game for players who already enjoy arithmetic, not a substitute for teaching the underlying methods.
+<section lang="el" markdown="1">
 
-## Where can I find more ideas?
+## Ο κήπος της Μίμι {#ellinika}
 
-Read [Quick Maths for Kids: What the Timed Android Game Asks]({{ '/blog/quick-maths-games-for-kids/' | relative_url }}) for ways to make a brief game session conversational. For a visual pair-finding game, try [Simple Memory Game]({{ '/games/simple-memory-game/' | relative_url }}).
+Το Quick Maths έγινε ο κήπος της Μίμι. Στη θέση του κουίζ με χρονόμετρο θα βρείτε τρία σύντομα παιχνίδια για μικρά παιδιά.
+
+* **Μέτρα με τη Μίμι.** Πάτησε κάθε καρότο μία φορά. Διάλεξε πόσα είναι όλα μαζί, με τη βοήθεια των αριθμών και των τελειών.
+* **Βάλε και βγάλε.** Πρόσθεσε ένα καρότο ή δώσε ένα στη Μίμι. Πόσα έχεις τώρα;
+* **Πιο πολλά ή πιο λίγα;** Διάλεξε καλάθι. Αν χρειαστείς άλλη μια προσπάθεια, δες τα καρότα σε ζευγάρια και βρες πού περισσεύουν.
+
+<figure class="app-screenshot"><img src="/img/screenshots/mimi-compare-el.webp" width="1080" height="1920" loading="lazy" alt="Η Μίμι ζητά να βρεις το καλάθι με τα περισσότερα καρότα." /></figure>
+
+Η πρόοδος αποθηκεύεται στη συσκευή. Το παιχνίδι λειτουργεί χωρίς σύνδεση, διαφημίσεις, αγορές ή λογαριασμό. Οι γραπτές οδηγίες είναι στα ελληνικά και στα αγγλικά. Η εκφώνηση είναι μόνο στα αγγλικά.
+
+[Δείτε το παιχνίδι στο Google Play](https://play.google.com/store/apps/details?id=mobile.brain.games.quickmaths&hl=el) · [Πολιτική απορρήτου](/privacy/quick-maths/)
+
+</section>
