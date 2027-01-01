@@ -31,3 +31,15 @@ Use the landing URL as the Search Console page filter after indexing. Review imp
 The player was built from Otter Keys with Flutter and dart2js using the /play/otter-keys/ base href, locked packages and local CanvasKit resources. Retain the Chromium and general CanvasKit variants and the webparagraph fallback. Exclude source maps, symbol debug files, unused renderer artifacts and the deprecated Flutter service worker. The site wrapper suppresses indexing of the player. Local browser saves are isolated under the otter_keys. prefix. Run bundle exec rake test and start a local server to check the homepage, landing CTA and player before a future release.
 
 Use a fresh cache for deployment smoke tests. Confirm HTTP 200 for the landing, player, JavaScript, local Wasm, both screenshots and sitemap. Check that builds stop pulling old assets and that a player can still save and load progress.
+
+## Beginner polish review · 2 January 2027
+
+| Public evidence | Otter Keys decision |
+| --- | --- |
+| [Kids Piano](https://play.google.com/store/apps/details?id=com.sonlam.kidspiano) describes a child-friendly keyboard, play-along material and progression from simple to advanced. | Keep one familiar keyboard and use a temporary cue for C–E. Fade it for recall. |
+| [Ultimidi](https://www.ultimidi.com/) shows a highlighted first note, beat feedback and replay of tricky material. | Make C visibly pulse in the existing beat demonstration, including when muted. The written count and explicit rest remain. |
+| [PianoKite](https://pianokite.com/lessons/) describes one skill at a time and practice with forgiving retries. | Add an Encore with two short original C–G contours. Learners watch, copy with cues and then repeat independently. Encore opens after three River trips, including for existing players who already reached that milestone. |
+
+In production, the next key after the first C and the piano during a muted beat example were both visually neutral. In staging, a sampled point on the target key changed from near-white to gold in both cases. The note names, written prompts, focus outline and existing retry behavior remain available. Staged Chrome verified the launch and all eight visible keys at 320×568, 390×740, 568×195 and 1280×800. Local progress uses the same web storage prefix, with a separate completion count for Encore. Original synthesized audio and the public catalogue icon and ordering are unchanged.
+
+The test pass included the desktop journey from C through the third River and Encore unlock, the mobile-size journey through the first River, and both new tunes from an existing three-pearl save on desktop and mobile-size Chrome. In the first-touch browser trace, the first oscillator was scheduled about 3 ms after input. This is a browser scheduling sample. Physical speaker onset and spoken screen-reader output remain unverified. Both notes of a C/E overlap registered in the browser analyser and mute disconnected the audio bus. No new analytics, remote resources or accounts are required.

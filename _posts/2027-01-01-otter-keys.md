@@ -24,7 +24,7 @@ platforms:
 
 Start with the golden C. Next, find D and E, then recognize them after the letters disappear. In Echo Cove, listen to one note and try to match it. In Lily Pond, tap C four times with evenly spaced taps. Watch Pip play a short tune, copy it, and try it again from memory.
 
-River combines those skills. Later trips introduce F and G, add notes to the tune and move the silent beat to a different place. Each challenge is short, examples can be repeated, and you can revisit unlocked stops.
+River combines those skills. Later trips introduce F and G, add notes to the tune and move the silent beat to a different place. After three River trips, Encore opens two short tunes with notes from C to G. Watch the example, copy the notes with guidance, then play them from memory. You can repeat examples and revisit unlocked stops.
 
 <figure class="app-feature-graphic">
   <img src="/img/otter-keys/tune.webp" alt="Tune practice showing the notes D, C and E above the piano keys" width="1280" height="800" loading="lazy" decoding="async">
