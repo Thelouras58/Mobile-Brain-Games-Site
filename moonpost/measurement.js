@@ -6,7 +6,8 @@
   const receiver = route + 'statistics.html';
   const allowed = id => id === 'G-2D64YBHD7D' || (debug && id === 'G-TEST000000');
   if (!debug && origin !== 'https://mobilebraingames.com') return;
-  const valid = (name, level) => Number.isInteger(level) && level >= 1 && level <= 12 &&
+  const catalog = () => (self === parent ? self : parent).moonpostLevelCount;
+  const valid = (name, level) => Number.isInteger(level) && level >= 1 && Number.isInteger(catalog()) && level <= catalog() &&
     ['game_start', 'level_start', 'level_complete', 'tutorial_complete', 'level_retry'].includes(name);
 
   if (location.pathname === receiver) {
