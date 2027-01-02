@@ -77,7 +77,7 @@ def check_policy(root: Path, slug: str) -> None:
 
 def main() -> None:
     root = Path("_site")
-    for slug in ("quick-maths", "word-sprint", "quick-tap"):
+    for slug in ("quick-maths", "word-sprint", "quick-tap", "calmquest"):
         check_policy(root, slug)
 
     # These are the current home/SEO experiment routes, which intentionally
